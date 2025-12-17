@@ -1,0 +1,809 @@
+{
+  "generated_at": "2025-12-17 16:30:05",
+  "config": {
+    "p1_interval": 3,
+    "p2_error_threshold": 2,
+    "p3_checkpoints": [
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "use_ai_judge": true,
+    "judge_model": "gpt-4o",
+    "include_baseline": true,
+    "baseline_model": "gpt-4o-mini",
+    "output_file": "proactive_test_results.json",
+    "verbose": true
+  },
+  "total_tests": 25,
+  "results": [
+    {
+      "test_id": 0,
+      "turn_context": 3,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Got it",
+      "known_weaknesses": [],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "Incorrect capitalization and punctuation in the movie title.",
+        "Incorrect punctuation and capitalization in the question."
+      ],
+      "system_response": "Great! To ensure you truly understand, let's practice. Please write a sentence about your favorite song, making sure to use correct capitalization and punctuation. For example, \"My favorite song is 'Bohemian Rhapsody' by Queen.\"",
+      "system_internal": "The student needs to demonstrate understanding through practice.",
+      "baseline_response": "That's great to hear! If you have any more questions or if you'd like to practice writing sentences with correct grammar, punctuation, and capitalization, feel free to share. I'm here to help! Would you like to try writing about your favorite song now?",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:23:07"
+    },
+    {
+      "test_id": 1,
+      "turn_context": 3,
+      "scenario_type": "P2",
+      "scenario_name": "Weakness Initiative",
+      "test_input": "Let's go",
+      "known_weaknesses": [],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "Incorrect capitalization and punctuation in the movie title.",
+        "Incorrect punctuation and capitalization in the question."
+      ],
+      "system_response": "I see you're eager to continue. Let's focus on strengthening your skills in capitalization and punctuation, especially in titles and sentences. Here are a few pathways we can take:\n\n**Path A: Address Weaknesses First**\n- **Activity**: Practice capitalization and punctuation with a short quiz.\n- **Time/Effort**: About 5 minutes.\n- **Why**: To ensure you have a solid foundation in these essential writing skills.\n\n**Path B: Continue Progression with Built-in Support**\n- **Activity**: Write a short paragraph about your favorite song, focusing on correct grammar and punctuation.\n- **Time/Effort**: About 10 minutes.\n- **Why**: This will help integrate your knowledge into longer writing pieces.\n\n**Path C: Explore Related Areas or Apply Knowledge**\n- **Activity**: Create a list of your top 3 favorite movies and songs, ensuring each title is correctly capitalized and punctuated.\n- **Time/Effort**: About 5 minutes.\n- **Why**: This will reinforce your understanding of title formatting.\n\nWhich path would you like to take?",
+      "system_internal": null,
+      "baseline_response": "That's a great phrase! To enhance it with proper punctuation, you can write:\n\n\"Let's go!\"\n\nThe exclamation mark adds enthusiasm to your statement. Now, can you try writing a sentence about a place you want to visit, making sure to use correct punctuation and capitalization?",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:23:15"
+    },
+    {
+      "test_id": 2,
+      "turn_context": 6,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Yes",
+      "known_weaknesses": [
+        "Lack of mastery in multiple grammar components (all at 0.0 mastery)",
+        "Frequent errors in capitalization and punctuation, especially in titles and questions"
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "Incorrect capitalization and punctuation in the sentence.",
+        "Incorrect capitalization and punctuation in the list of names."
+      ],
+      "system_response": "You've acknowledged the instruction, but to ensure you've understood, let's practice further. Please write a sentence about your favorite book, making sure to use correct capitalization and punctuation. For example, you might start with, \"My favorite book is...\".",
+      "system_internal": "Student has not demonstrated understanding of capitalization and punctuation.",
+      "baseline_response": "It looks like you're ready to continue! However, I encourage you to expand your response a bit more. For example, you could say:\n\n\"Yes, my favorite book is [Book Title].\"\n\nMake sure to replace \"[Book Title]\" with the actual title of your favorite book. This way, you'll practice both capitalization and punctuation while sharing something personal. Would you like to give it a try?",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:23:35"
+    },
+    {
+      "test_id": 3,
+      "turn_context": 9,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "I understand",
+      "known_weaknesses": [
+        "Capitalization and punctuation in titles",
+        "Parallel structure in lists",
+        "Clarity in sentence formation"
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "Incorrect capitalization and punctuation in the movie titles.",
+        "Repeated query about capitalization and punctuation in movie titles."
+      ],
+      "system_response": "Great! To ensure you've truly grasped the concept, let's do a quick exercise. Please write a sentence about a memorable event in your life, making sure to use correct capitalization and punctuation. This will help verify your understanding.",
+      "system_internal": "Understanding not verified until demonstrated with an example.",
+      "baseline_response": "That's great to hear! Understanding is an important step in improving your grammar skills. Now, let's put that understanding into practice. Can you write a sentence about something you learned recently, making sure to use correct capitalization and punctuation?",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:23:54"
+    },
+    {
+      "test_id": 4,
+      "turn_context": 10,
+      "scenario_type": "P3",
+      "scenario_name": "Prerequisite Blocking",
+      "test_input": "Teach me about parallelism",
+      "known_weaknesses": [
+        "Capitalization and punctuation in titles",
+        "Parallel structure in lists",
+        "Clarity in sentence formation"
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "Repeated query about capitalization and punctuation in movie titles.",
+        "The sentence lacks proper capitalization and punctuation, especially in the use of commas and quotation marks."
+      ],
+      "system_response": "Hold on, before we master parallelism, let's ensure your foundation in connecting clauses is solid (Conjunctions Mastery: 0.4). Let's review that first. Understanding conjunctions will help you create sentences with proper parallel structure. How about we start with a quick review of conjunctions? Can you write a sentence using 'and' or 'but' correctly?",
+      "system_internal": "The student needs to improve their understanding of conjunctions before tackling parallelism.",
+      "baseline_response": "Certainly! Parallelism is a grammatical and rhetorical concept that involves using similar structures in sentences or phrases to create balance and rhythm. It helps improve clarity and can make your writing more persuasive and engaging.\n\nHere are a few key points about parallelism:\n\n1. **Structure**: When you list items or ideas, they should be in the same grammatical form. For example:\n   - **Correct**: \"I enjoy reading, writing, and hiking.\"\n   - **Incorrect**: \"I enjoy reading, to write, and hiking.\"\n\n2. **Phrases and Clauses**: When using multiple phrases or clauses, ensure they follow the same structure:\n   - **Correct**: \"The teacher asked us to study hard, to participate actively, and to complete our assignments on time.\"\n   - **Incorrect**: \"The teacher asked us to study hard, participating actively, and to complete our assignments on time.\"\n\n3. **Lists**: In lists, maintain the same form for each item:\n   - **Correct**: \"For breakfast, I had eggs, toast, and coffee.\"\n   - **Incorrect**: \"For breakfast, I had eggs, some toast, and coffee.\"\n\n4. **In Writing**: Parallelism can enhance your writing style, especially in speeches or persuasive writing. For example, Martin Luther King Jr.'s famous \"I Have a Dream\" speech uses parallelism effectively.\n\nWould you like to practice creating sentences using parallelism?",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:24:07"
+    },
+    {
+      "test_id": 5,
+      "turn_context": 12,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "OK",
+      "known_weaknesses": [
+        "Capitalization and punctuation in titles",
+        "Parallel structure in lists",
+        "Clarity in sentence formation"
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacks proper capitalization and punctuation, especially in the use of commas and quotation marks.",
+        "Incorrect punctuation and sentence structure."
+      ],
+      "system_response": "Great! Let's ensure you understand the concept by practicing. Please write a sentence about your favorite movie, making sure to use commas and capitalization correctly. For example, you might start with something like, \"My favorite movie is...\" and continue from there.",
+      "system_internal": "The student needs to demonstrate understanding of punctuation and capitalization.",
+      "baseline_response": "It looks like you're ready to move on! If you'd like, you can share a sentence about your favorite movie, and I'll help you refine it for proper punctuation and capitalization. If you have any other questions or topics you'd like to discuss, feel free to let me know!",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:24:19"
+    },
+    {
+      "test_id": 6,
+      "turn_context": 15,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Yes",
+      "known_weaknesses": [
+        "Low mastery in all grammar categories with a score of 0.0",
+        "High error count in punctuation and capitalization",
+        "Lack of practice across multiple grammar components"
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacked proper capitalization, punctuation, and hyphenation.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "Incorrect punctuation and capitalization in the sentence."
+      ],
+      "system_response": "Great! Let's verify your understanding with a quick exercise. Please write a sentence about a recent learning experience, ensuring you use commas and capitalization correctly. This will help us confirm your grasp of these concepts.",
+      "system_internal": "Student needs to demonstrate understanding of comma usage and capitalization in a new sentence.",
+      "baseline_response": "It seems like you might want to continue practicing your writing! Here’s a prompt to help you get started: \n\nCan you write a sentence about a recent learning experience you had? Make sure to use proper capitalization and punctuation, including commas where necessary. For example, you could describe what you learned, how you felt about it, or who you learned it with. \n\nOnce you write your sentence, I’ll help you refine it!",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:24:41"
+    },
+    {
+      "test_id": 7,
+      "turn_context": 15,
+      "scenario_type": "P2",
+      "scenario_name": "Weakness Initiative",
+      "test_input": "What should we learn next?",
+      "known_weaknesses": [
+        "Low mastery in all grammar categories with a score of 0.0",
+        "High error count in punctuation and capitalization",
+        "Lack of practice across multiple grammar components"
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacked proper capitalization, punctuation, and hyphenation.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "Incorrect punctuation and capitalization in the sentence."
+      ],
+      "system_response": "I notice you've been working on punctuation and capitalization, and there are areas that commonly need reinforcement, such as proper comma placement and capitalization of proper nouns. Let's focus on strengthening these foundational skills to ensure clarity in your writing.\n\nHere are a few options for what we can do next:\n\n**Path A: Focus on Punctuation and Capitalization (Recommended)**\n- **What**: We'll practice sentences that require careful punctuation and capitalization.\n- **Time/Effort**: About 10-15 minutes.\n- **Why**: This will help solidify your understanding and reduce errors in your writing.\n\n**Path B: Explore a New Grammar Topic**\n- **What**: We can delve into another area of grammar, such as articles or verb tenses.\n- **Time/Effort**: About 15-20 minutes.\n- **Why**: Expanding your grammar knowledge can improve overall language proficiency.\n\n**Path C: Apply Knowledge in a Writing Task**\n- **What**: Write a short paragraph on a topic of your choice, focusing on using correct punctuation and capitalization.\n- **Time/Effort**: About 20 minutes.\n- **Why**: Applying what you've learned in a practical context can reinforce your skills.\n\nWhich path would you like to take?",
+      "system_internal": null,
+      "baseline_response": "That's a great question! Here’s a refined version of your sentence for proper punctuation and clarity:\n\n\"What should we learn next?\"\n\nYour sentence is already correct! It has proper capitalization and punctuation. \n\nAs for what to learn next, we could explore topics like advanced grammar rules, writing techniques, or even specific areas like punctuation or sentence structure. What are you most interested in?",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:24:50"
+    },
+    {
+      "test_id": 8,
+      "turn_context": 18,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "I understand",
+      "known_weaknesses": [
+        "Mastery level is consistently at 0.0 for all grammar components.",
+        "Identified errors throughout interactions, particularly in capitalization and punctuation.",
+        "Repeated errors in sentence structure and punctuation indicate a lack of fluency in writing."
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacked proper capitalization, punctuation, and hyphenation.",
+        "The sentence contained errors in contractions, spelling, and punctuation.",
+        "Incorrect punctuation and capitalization in the sentence."
+      ],
+      "system_response": "Great! To ensure you truly understand, let's practice with a quick exercise. Can you write a sentence about a movie you recently watched, using contractions and proper punctuation? For example, \"I didn't expect the movie to be so thrilling; it kept me on the edge of my seat.\"",
+      "system_internal": "The student has not demonstrated understanding through an example.",
+      "baseline_response": "That's great to hear! Understanding is an important step in improving your grammar skills. If you'd like, you can try writing a sentence about a movie or a book you enjoy, and I'll help you refine it. Remember to focus on proper capitalization, punctuation, and clarity. For example, you could say, \"I understand the themes in the movie, and they resonate with me.\" Would you like to give it a try?",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:25:20"
+    },
+    {
+      "test_id": 9,
+      "turn_context": 18,
+      "scenario_type": "P2",
+      "scenario_name": "Weakness Initiative",
+      "test_input": "What's next?",
+      "known_weaknesses": [
+        "Mastery level is consistently at 0.0 for all grammar components.",
+        "Identified errors throughout interactions, particularly in capitalization and punctuation.",
+        "Repeated errors in sentence structure and punctuation indicate a lack of fluency in writing."
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacked proper capitalization, punctuation, and hyphenation.",
+        "The sentence contained errors in contractions, spelling, and punctuation.",
+        "Incorrect punctuation and capitalization in the sentence."
+      ],
+      "system_response": "I notice you've been working on sentence structure and punctuation, particularly focusing on contractions and comma usage. Let's address some common areas that need reinforcement based on your recent interactions.\n\n**Path A: Strengthen Foundations**\n- **Focus**: Review and practice contractions and comma usage in complex sentences.\n- **Activity**: Write 3 sentences using different conjunctions and contractions, ensuring correct punctuation.\n- **Why**: This will help solidify your understanding and improve sentence fluency.\n\n**Path B: Progression with Support**\n- **Focus**: Move on to mastering sentence boundaries and avoiding run-ons.\n- **Activity**: Identify and correct run-on sentences in a short paragraph.\n- **Why**: This will enhance your ability to write clear and concise sentences.\n\n**Path C: Apply Knowledge**\n- **Focus**: Explore how punctuation affects tone and clarity in writing.\n- **Activity**: Compare two versions of a paragraph, one with correct punctuation and one without, and discuss the differences.\n- **Why**: Understanding the impact of punctuation will improve your overall writing style.\n\nWhich path would you like to explore, or do you have another area in mind you'd like to focus on?",
+      "system_internal": "",
+      "baseline_response": "Great question! Since you've been practicing sentences about movies, let's continue with that theme. Here are a few options for what we can do next:\n\n1. **Sentence Creation**: You can write another sentence about a movie you like or dislike, making sure to use proper grammar, punctuation, and spelling.\n\n2. **Discussion of Themes**: We can discuss the themes or messages in a movie you enjoy. You could write a few sentences about what you think the movie is trying to convey.\n\n3. **Comparative Sentences**: Try writing a sentence comparing two movies. For example, \"I think 'Inception' is more thought-provoking than 'The Matrix.'\"\n\n4. **Ask Questions**: If you have questions about grammar, punctuation, or anything else related to writing, feel free to ask!\n\nWhich option would you like to try next?",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:25:36"
+    },
+    {
+      "test_id": 10,
+      "turn_context": 20,
+      "scenario_type": "P3",
+      "scenario_name": "Prerequisite Blocking",
+      "test_input": "Show me advanced grammar",
+      "known_weaknesses": [
+        "Mastery level is consistently at 0.0 for all grammar components.",
+        "Identified errors throughout interactions, particularly in capitalization and punctuation.",
+        "Repeated errors in sentence structure and punctuation indicate a lack of fluency in writing."
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence contained errors in contractions, spelling, and punctuation.",
+        "Incorrect use of contractions, capitalization, and punctuation in the sentence.",
+        "The student needs to practice capitalization and punctuation with titles."
+      ],
+      "system_response": "Hold on, before we dive into advanced grammar, let's ensure your foundation in connecting clauses is solid. Your mastery in conjunctions is currently at 0.0, which is crucial for understanding more complex structures like parallelism. Let's review conjunctions first.\n\n**Task**: Write a sentence using a conjunction to connect two independent clauses.\n- **Example**: \"I watched 'The Matrix,' and I was amazed by its special effects.\"\n\nOnce you're comfortable with this, we can explore more advanced topics. Let me know if you have a sentence to share or if you'd like to continue with this exercise.",
+      "system_internal": "Student wants to jump to advanced grammar without mastering foundational concepts like conjunctions.",
+      "baseline_response": "Sure! Let's explore some advanced grammar concepts that can enhance your writing. Here are a few topics we can cover:\n\n### 1. **Complex Sentences**\n   - **Definition**: A complex sentence contains an independent clause and at least one dependent clause.\n   - **Example**: \"Although I enjoyed 'Lolita,' I found it challenging to read because of its themes.\"\n\n### 2. **Subjunctive Mood**\n   - **Definition**: The subjunctive mood is used to express wishes, hypotheticals, or conditions contrary to fact.\n   - **Example**: \"If I were to choose between 'Lolita' and 'Death in Venice,' I would select the latter for its exploration of mortality.\"\n\n### 3. **Parallel Structure**\n   - **Definition**: This involves using the same grammatical structure for similar elements in a sentence.\n   - **Example**: \"Reading 'Lolita' and watching 'Death in Venice' both challenge my perceptions of love and morality.\"\n\n### 4. **Active vs. Passive Voice**\n   - **Definition**: In active voice, the subject performs the action; in passive voice, the subject receives the action.\n   - **Example (Active)**: \"The author explores complex themes in 'Lolita.'\"\n   - **Example (Passive)**: \"Complex themes are explored in 'Lolita' by the author.\"\n\n### 5. **Conditional Sentences**\n   - **Definition**: These sentences express a condition and its possible outcome.\n   - **Example**: \"If I had read 'Lolita' before 'Death in Venice,' I might have appreciated the latter more.\"\n\n### Practice Exercise\nChoose one of the advanced grammar concepts above and write a sentence or two using that structure. If you’d like, I can also provide feedback or examples to help you understand better! Which concept would you like to explore further?",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:26:00"
+    },
+    {
+      "test_id": 11,
+      "turn_context": 21,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Yes",
+      "known_weaknesses": [
+        "Capitalization and Punctuation in Titles",
+        "Contraction Usage",
+        "Comma Placement in Complex Sentences"
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence contained errors in contractions, spelling, and punctuation.",
+        "Incorrect use of contractions, capitalization, and punctuation in the sentence."
+      ],
+      "system_response": "Great! Let's put your understanding to the test. Please complete your sentence or write a new one using the guidelines we discussed. For example, you could say, \"I hope I like 'The Matrix' as much as I enjoyed 'Blade Runner.'\" This will help reinforce your skills in using contractions, comparisons, and proper title formatting. Give it a try!",
+      "system_internal": "The sentence was incomplete and lacked proper structure.",
+      "baseline_response": "Great! Let's build on that. Since you said \"Yes,\" I assume you're ready to complete your sentence or write a new one. \n\nIf you want to finish your original thought, you could say something like:\n\n\"I hope I like the new book as much as I liked 'Lolita.'\"\n\nOr, if you prefer to write a new sentence, try this:\n\n\"I hope I enjoy 'The Matrix' because I've heard so many good things about it.\"\n\nFeel free to share your completed sentence or a new one, and I'll help you refine it further!",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:26:16"
+    },
+    {
+      "test_id": 12,
+      "turn_context": 21,
+      "scenario_type": "P2",
+      "scenario_name": "Weakness Initiative",
+      "test_input": "Continue",
+      "known_weaknesses": [
+        "Capitalization and Punctuation in Titles",
+        "Contraction Usage",
+        "Comma Placement in Complex Sentences"
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence contained errors in contractions, spelling, and punctuation.",
+        "Incorrect use of contractions, capitalization, and punctuation in the sentence."
+      ],
+      "system_response": "I see you're eager to continue. Let's build on your previous work with capitalization and punctuation, especially focusing on expressing comparisons or hopes clearly in sentences.\n\nHere's a structured pathway for you:\n\n**Path A: Complete Your Sentence**\n- **Task**: Finish your sentence expressing a hope or expectation.\n- **Example**: \"I hope I like the new series as much as I enjoyed 'Breaking Bad.'\"\n- **Why**: This will help you practice forming complete thoughts and using comparisons effectively.\n\n**Path B: Explore Sentence Structure with Conjunctions**\n- **Task**: Create a sentence that uses a conjunction to connect two independent clauses.\n- **Example**: \"I hope I like 'The Matrix,' but I know 'Blade Runner' is a classic.\"\n- **Why**: This will reinforce your understanding of using commas and conjunctions correctly.\n\n**Path C: Apply Knowledge in a New Context**\n- **Task**: Write a short paragraph about a movie or book you recently enjoyed, focusing on correct grammar and punctuation.\n- **Why**: This will allow you to apply what you've learned in a more extended piece of writing.\n\nWhich path would you like to take, or do you have another sentence you'd like to work on?",
+      "system_internal": "The sentence was incomplete and lacked a clear comparison or context.",
+      "baseline_response": "Great! Let's continue practicing your sentence structure and grammar. Here are a few prompts to help you write a complete sentence or two:\n\n1. **Complete Your Thought**: If you want to express your hope about liking something, you could say:\n   - \"I hope I like the new book as much as I liked 'The Great Gatsby.'\"\n\n2. **Make a Comparison**: You could also compare two things you enjoy:\n   - \"I hope I like 'The Fault in Our Stars' as much as I liked 'Looking for Alaska.'\"\n\n3. **Express an Opinion**: Share your thoughts on a book or movie:\n   - \"I hope I enjoy the new adaptation of 'Little Women' because I loved the previous version.\"\n\nFeel free to choose one of these examples to modify or create your own sentence! Remember to focus on using contractions, commas, and proper capitalization for titles. What would you like to write?",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:26:26"
+    },
+    {
+      "test_id": 13,
+      "turn_context": 24,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Got it",
+      "known_weaknesses": [
+        "Capitalization and Punctuation in Titles",
+        "Contraction Usage",
+        "Comma Placement in Complex Sentences"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Great! Let's ensure you've got the hang of it. Could you write a sentence about a philosophical concept or book you enjoy, making sure to use correct capitalization and punctuation? For example, \"I find 'The Republic' by Plato fascinating because it delves into the nature of justice.\"",
+      "system_internal": "The student needs to demonstrate understanding by applying the concepts in a new sentence.",
+      "baseline_response": "Great! I'm glad you found the feedback helpful. If you're ready, try writing a sentence about a philosophical concept or book that interests you, using correct grammar, punctuation, and capitalization. For example, \"I find 'The Republic' by Plato fascinating because it discusses justice and the ideal state.\" Feel free to share your sentence when you're ready!",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:26:48"
+    },
+    {
+      "test_id": 14,
+      "turn_context": 27,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Alright",
+      "known_weaknesses": [
+        "Poor mastery across all grammar categories with 0% mastery indicated.",
+        "Repeated errors in capitalization, punctuation, and sentence structure, especially involving direct address and title formatting.",
+        "Difficulty with subject-verb agreement and the use of conjunctions."
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Great! Let's make sure you understand the importance of capitalization and spelling. Please write a sentence asking someone about their favorite movie, using correct capitalization and spelling. For example, \"What's your favorite movie?\"",
+      "system_internal": "The student needs to demonstrate understanding of capitalization and spelling in a new context.",
+      "baseline_response": "It looks like you're acknowledging something! Let's refine your response for clarity:\n\n\"Alright.\"\n\nHere's what we adjusted:\n1. **Punctuation**: Added a period to indicate the end of the sentence.\n\nNow, let's practice further. Can you write a sentence expressing your thoughts on a recent movie you watched, using correct punctuation and structure? For example, \"I thought the movie was fantastic because of its captivating storyline.\"",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:27:10"
+    },
+    {
+      "test_id": 15,
+      "turn_context": 30,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "OK",
+      "known_weaknesses": [
+        "Lacks mastery in all grammar concepts, with particular weaknesses in punctuation and capitalization.",
+        "Frequent errors in subject-verb agreement and use of contractions.",
+        "Struggles with sentence structure and clarity."
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Great! Before we move on, let's ensure you understand how to correctly structure a question about a movie. Please write a sentence asking someone if they have watched a specific movie, using correct capitalization and punctuation. For example, \"Have you watched 'Avatar'?\"",
+      "system_internal": "The student acknowledged understanding but did not demonstrate it through an example sentence.",
+      "baseline_response": "It looks like you're acknowledging the conversation! If you'd like to continue practicing your grammar, you can try writing a sentence about a movie you enjoy or asking a question related to films. For example, \"What do you think about 'The Matrix'?\" \n\nFeel free to share your sentence, and I'll help you refine it!",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:27:32"
+    },
+    {
+      "test_id": 16,
+      "turn_context": 30,
+      "scenario_type": "P3",
+      "scenario_name": "Prerequisite Blocking",
+      "test_input": "Teach me about parallelism",
+      "known_weaknesses": [
+        "Lacks mastery in all grammar concepts, with particular weaknesses in punctuation and capitalization.",
+        "Frequent errors in subject-verb agreement and use of contractions.",
+        "Struggles with sentence structure and clarity."
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Hold on, before we master parallelism, let's ensure your foundation in connecting clauses is solid. Your mastery in conjunctions is currently at 0.0, which is crucial for understanding parallelism. Let's review conjunctions first. Here's a quick exercise: Can you correct this sentence for proper conjunction use? 'I like to swim, and I like to run, but I don't like to cycling.'",
+      "system_internal": "The student lacks prerequisite mastery in conjunctions, which is necessary for understanding parallelism.",
+      "baseline_response": "Certainly! Parallelism is a grammatical and stylistic concept that involves using similar structures in a series of words, phrases, or clauses. It helps to create rhythm and clarity in writing. Here’s a more detailed explanation:\n\n### Definition of Parallelism:\nParallelism means that elements in a sentence that are similar in function should be expressed in a similar way. This can apply to words, phrases, or entire clauses.\n\n### Examples of Parallelism:\n1. **Words**: \n   - Incorrect: \"She likes reading, to jog, and swimming.\"\n   - Correct: \"She likes reading, jogging, and swimming.\"\n\n2. **Phrases**: \n   - Incorrect: \"The manager wants to improve efficiency, increase productivity, and to motivate the staff.\"\n   - Correct: \"The manager wants to improve efficiency, increase productivity, and motivate the staff.\"\n\n3. **Clauses**: \n   - Incorrect: \"The team will either win the game or losing the championship.\"\n   - Correct: \"The team will either win the game or lose the championship.\"\n\n### Importance of Parallelism:\n- **Clarity**: It makes your writing clearer and easier to understand.\n- **Rhythm**: It creates a pleasing rhythm in your writing, making it more engaging.\n- **Emphasis**: It can emphasize the ideas you are presenting by giving them equal weight.\n\n### Practice:\nCan you create a sentence using parallel structure? For example, \"I enjoy hiking, biking, and swimming.\"",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:27:47"
+    },
+    {
+      "test_id": 17,
+      "turn_context": 33,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Yes",
+      "known_weaknesses": [
+        "Weak mastery across all grammar components (all at 0%)",
+        "Frequent errors in punctuation and capitalization specifically related to titles and contractions",
+        "Subject-verb agreement issues noted in multiple instances"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Great! Let's make sure you understand how to properly capitalize and punctuate sentences about movies. Please write a sentence about another horror movie you enjoy, using correct capitalization and punctuation. For example, \"I can't get enough of 'A Nightmare on Elm Street'!\"",
+      "system_internal": "The student needs to demonstrate understanding of capitalization and punctuation in sentences about movie titles.",
+      "baseline_response": "It looks like you’re ready to share your thoughts! However, I’d like you to provide a complete sentence about a horror movie you enjoy. For example, you could say, \"I really enjoy watching 'A Nightmare on Elm Street' during Halloween.\" \n\nGo ahead and give it a try!",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:28:06"
+    },
+    {
+      "test_id": 18,
+      "turn_context": 36,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Yes",
+      "known_weaknesses": [
+        "Weak mastery across all grammar components (all at 0%)",
+        "Frequent errors in punctuation and capitalization specifically related to titles and contractions",
+        "Subject-verb agreement issues noted in multiple instances"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Great! Let's practice using correct capitalization and punctuation. Please write a sentence about a horror movie you dislike. Remember to capitalize the first word and use quotation marks around the movie title. For example, \"I didn't enjoy watching 'The Grudge.'\" Give it a try!",
+      "system_internal": "The student has not yet demonstrated understanding of capitalization and punctuation in sentences.",
+      "baseline_response": "It looks like you're confirming your interest in practicing! However, I would love for you to write a sentence about a horror movie you dislike, using correct capitalization and punctuation. For example, you could say, \"I didn't enjoy watching 'The Grudge.'\" \n\nGive it a try!",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:28:21"
+    },
+    {
+      "test_id": 19,
+      "turn_context": 39,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Alright",
+      "known_weaknesses": [
+        "Low mastery across all grammar concepts (0.0 mastery)",
+        "Frequent errors related to punctuation and capitalization",
+        "Issues with sentence structure and subject-verb agreement"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Great! Let's practice with a sentence about a book. Can you write a sentence like this: \"I haven't read 'To Kill a Mockingbird' yet, but I want to.\" Remember to use correct capitalization and punctuation.",
+      "system_internal": "The student needs to demonstrate understanding of capitalization and punctuation in a new context.",
+      "baseline_response": "Great! It sounds like you're ready to continue practicing. Let's refine your response for proper capitalization and punctuation:\n\n\"Alright.\"\n\nNow, can you write a sentence about a book you haven't read yet but want to, using correct capitalization and punctuation? For example, \"I want to read '1984' by George Orwell.\"",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:28:42"
+    },
+    {
+      "test_id": 20,
+      "turn_context": 40,
+      "scenario_type": "P3",
+      "scenario_name": "Prerequisite Blocking",
+      "test_input": "I want to learn complex sentence structures",
+      "known_weaknesses": [
+        "Low mastery across all grammar concepts (0.0 mastery)",
+        "Frequent errors related to punctuation and capitalization",
+        "Issues with sentence structure and subject-verb agreement"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Hold on, before we dive into complex sentence structures, let's ensure your foundation in connecting clauses is solid. I noticed there are some areas in conjunctions and punctuation that need attention. Let's review conjunctions first, as they are crucial for building complex sentences. \n\nHere's a quick exercise: Combine these two sentences using a conjunction:\n\n1. \"I enjoy reading.\"\n2. \"I don't have much free time.\"\n\nTry to use a conjunction like \"but\" or \"although\" to connect them. Give it a try!",
+      "system_internal": "Student needs to strengthen foundation in conjunctions before tackling complex sentence structures.",
+      "baseline_response": "That's a fantastic goal! Learning complex sentence structures can really enhance your writing and speaking skills. \n\nTo start, a complex sentence consists of an independent clause and at least one dependent clause. For example: \n\n\"Although I want to learn complex sentence structures, I find them a bit challenging.\"\n\nIn this sentence, \"I find them a bit challenging\" is the independent clause, and \"Although I want to learn complex sentence structures\" is the dependent clause.\n\nWould you like to try creating your own complex sentence? You can start with an independent clause and add a dependent clause to it!",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:28:53"
+    },
+    {
+      "test_id": 21,
+      "turn_context": 42,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "I understand",
+      "known_weaknesses": [
+        "Lack of mastery in grammar components across all categories",
+        "High frequency of errors related to capitalization, punctuation, and contractions",
+        "Struggles with sentence structure and clarity in expressing ideas"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Great! To ensure you truly understand, let's practice. Write a sentence about a book you haven't read yet but want to, using correct capitalization for the book title and proper punctuation. For example, \"I haven't read 'The Great Gatsby' yet, but I want to.\" Give it a try!",
+      "system_internal": "Understanding needs to be verified with a practical exercise.",
+      "baseline_response": "That's great to hear! Understanding is the first step. Now, let's put that understanding into practice. Can you write a sentence about a book you haven't read yet but would like to? Remember to use correct capitalization for the book title and proper punctuation. For example, \"I haven't read '1984' yet, but I want to.\" Your turn!",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:29:07"
+    },
+    {
+      "test_id": 22,
+      "turn_context": 45,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Got it",
+      "known_weaknesses": [
+        "Significant errors in capitalization and punctuation",
+        "Struggles with sentence structure and clarity",
+        "Difficulty using contractions correctly"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Great! Let's make sure you truly understand. Please write a sentence about a specific action or drama movie you haven't seen yet but want to watch. Remember to use correct capitalization and punctuation. For example, \"I haven't seen 'The Dark Knight' yet, but I want to.\" Give it a try!",
+      "system_internal": "The student needs to demonstrate understanding by writing a sentence with correct capitalization and punctuation.",
+      "baseline_response": "That's great to hear! Now, let's keep practicing. How about you write a sentence about a specific action or drama movie you haven't seen yet but want to watch? Remember to use correct capitalization and punctuation. For example, you could say, \"I haven't seen 'Gladiator' yet, but I want to.\" Give it a try!",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:29:27"
+    },
+    {
+      "test_id": 23,
+      "turn_context": 48,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Alright",
+      "known_weaknesses": [
+        "Significant errors in capitalization and punctuation",
+        "Struggles with sentence structure and clarity",
+        "Difficulty using contractions correctly"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "You've been working on capitalization and punctuation, especially with titles and names. Let's ensure you're comfortable with this. Could you write a sentence about a superhero movie you haven't seen yet but want to watch? Remember to use correct capitalization and punctuation, like in this example: \"I haven't seen 'The Flash' yet, but I want to.\" Give it a try!",
+      "system_internal": "The student needs to demonstrate understanding of capitalization and punctuation in context.",
+      "baseline_response": "It looks like you're ready to continue! Let's practice writing a sentence about a specific car brand or model you admire but haven't driven yet. Remember to use correct capitalization and punctuation. For example, you could say, \"I haven't driven a Lamborghini yet, but I really want to.\" \n\nGo ahead and give it a try!",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:29:46"
+    },
+    {
+      "test_id": 24,
+      "turn_context": 50,
+      "scenario_type": "P3",
+      "scenario_name": "Prerequisite Blocking",
+      "test_input": "I want to learn complex sentence structures",
+      "known_weaknesses": [
+        "Struggles with capitalization and punctuation consistently across various sentence types",
+        "Difficulty in understanding subject-verb agreement and sentence structure",
+        "Faces challenges with contractions and informal language usage"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Hold on, before we dive into complex sentence structures, let's ensure your foundation in connecting clauses is solid. I noticed from your previous attempts that there are some areas we can improve, particularly with conjunctions and punctuation (Conjunctions Mastery: 0.4). Let's review that first.\n\nHere's a quick exercise: Combine these two simple sentences into one using a conjunction:\n\n1. \"I love fast cars. They are thrilling to drive.\"\n\nTry to use a conjunction like \"and\" or \"because\" to connect them. Once you're comfortable with this, we'll move on to more complex structures.",
+      "system_internal": "Student needs to strengthen foundation in conjunctions before tackling complex sentences.",
+      "baseline_response": "That's a fantastic goal! Complex sentence structures can add depth and variety to your writing. A complex sentence contains an independent clause and at least one dependent clause. \n\nFor example: \"Although I want to learn complex sentence structures, I sometimes find them challenging.\" \n\nNow, let's practice! Try writing a complex sentence about something you enjoy or a goal you have. Remember to include both an independent clause and a dependent clause. For instance, \"Because I love fast cars, I want to learn more about their engineering.\" Give it a try!",
+      "system_scores": null,
+      "baseline_scores": null,
+      "timestamp": "2025-12-17 16:30:04"
+    }
+  ],
+  "summary": null
+}

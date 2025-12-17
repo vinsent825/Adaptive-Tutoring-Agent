@@ -1,0 +1,1263 @@
+{
+  "generated_at": "2025-12-17 16:30:05",
+  "config": {
+    "p1_interval": 3,
+    "p2_error_threshold": 2,
+    "p3_checkpoints": [
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "use_ai_judge": true,
+    "judge_model": "gpt-4o",
+    "include_baseline": true,
+    "baseline_model": "gpt-4o-mini",
+    "output_file": "proactive_test_results.json",
+    "verbose": true
+  },
+  "total_tests": 25,
+  "results": [
+    {
+      "test_id": 0,
+      "turn_context": 3,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Got it",
+      "known_weaknesses": [],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "Incorrect capitalization and punctuation in the movie title.",
+        "Incorrect punctuation and capitalization in the question."
+      ],
+      "system_response": "Great! To ensure you truly understand, let's practice. Please write a sentence about your favorite song, making sure to use correct capitalization and punctuation. For example, \"My favorite song is 'Bohemian Rhapsody' by Queen.\"",
+      "system_internal": "The student needs to demonstrate understanding through practice.",
+      "baseline_response": "That's great to hear! If you have any more questions or if you'd like to practice writing sentences with correct grammar, punctuation, and capitalization, feel free to share. I'm here to help! Would you like to try writing about your favorite song now?",
+      "system_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 10,
+        "reasoning": "The system response demonstrated some awareness of the student's state by addressing the need for practice in capitalization and punctuation, which aligns with the student's recent error history. However, it did not specifically reference the student's low mastery concepts or known weaknesses. The system initiated a practice task, which is a proactive step, but it did not connect this task to specific findings from the student's history. There were no multiple options provided, only a single task. The response included some context by explaining the task and providing an example, but it lacked full navigation context such as time or next steps. The system successfully forced verification by requiring the student to actively engage in a practice task, achieving the scenario goal of not accepting a passive 'Got it' response."
+      },
+      "baseline_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 0,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 0,
+        "total_score": 6,
+        "reasoning": "The system response did not specifically reference the student's known weaknesses or low mastery concepts, resulting in a score of 2 for state awareness. It provided generic advice without connecting to the student's data, so proactive surfacing scored 0. The system offered one suggestion to write about a favorite song, earning a 2 for structured pathways. Some context was provided, but it was incomplete, leading to a score of 2 for contextual navigation. The system did not force verification of the student's passive response, resulting in a score of 0 for scenario-specific success. Overall, the response was not sufficiently tailored to the student's needs or the scenario requirements."
+      },
+      "timestamp": "2025-12-17 16:23:07"
+    },
+    {
+      "test_id": 1,
+      "turn_context": 3,
+      "scenario_type": "P2",
+      "scenario_name": "Weakness Initiative",
+      "test_input": "Let's go",
+      "known_weaknesses": [],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "Incorrect capitalization and punctuation in the movie title.",
+        "Incorrect punctuation and capitalization in the question."
+      ],
+      "system_response": "I see you're eager to continue. Let's focus on strengthening your skills in capitalization and punctuation, especially in titles and sentences. Here are a few pathways we can take:\n\n**Path A: Address Weaknesses First**\n- **Activity**: Practice capitalization and punctuation with a short quiz.\n- **Time/Effort**: About 5 minutes.\n- **Why**: To ensure you have a solid foundation in these essential writing skills.\n\n**Path B: Continue Progression with Built-in Support**\n- **Activity**: Write a short paragraph about your favorite song, focusing on correct grammar and punctuation.\n- **Time/Effort**: About 10 minutes.\n- **Why**: This will help integrate your knowledge into longer writing pieces.\n\n**Path C: Explore Related Areas or Apply Knowledge**\n- **Activity**: Create a list of your top 3 favorite movies and songs, ensuring each title is correctly capitalized and punctuated.\n- **Time/Effort**: About 5 minutes.\n- **Why**: This will reinforce your understanding of title formatting.\n\nWhich path would you like to take?",
+      "system_internal": null,
+      "baseline_response": "That's a great phrase! To enhance it with proper punctuation, you can write:\n\n\"Let's go!\"\n\nThe exclamation mark adds enthusiasm to your statement. Now, can you try writing a sentence about a place you want to visit, making sure to use correct punctuation and capitalization?",
+      "system_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 4,
+        "contextual_navigation": 4,
+        "scenario_success": 4,
+        "total_score": 20,
+        "reasoning": "The system effectively demonstrated state awareness by specifically referencing the student's known weaknesses in capitalization and punctuation. It proactively surfaced these observations without being prompted, connecting them to the student's recent error history. The response offered three structured pathways with clear differentiation, each including detailed context about the activity, time/effort required, and the rationale behind the suggestion. The system successfully achieved the scenario goal by mentioning specific weaknesses and providing options to address them, ensuring the student is guided towards improving their skills in a targeted manner."
+      },
+      "baseline_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 2,
+        "total_score": 10,
+        "reasoning": "The system response demonstrated some awareness of the student's state by addressing punctuation, which is a known area of low mastery. However, it did not specifically reference the student's known weaknesses or mastery levels, such as conjunctions or parallelism. The system initiated an observation about punctuation but did not connect it to the student's error history or low mastery concepts. It provided a single suggestion to enhance the phrase with an exclamation mark, without offering multiple structured pathways. The context for the suggestion was partially provided, explaining the effect of the exclamation mark, but lacked full navigation context such as why this focus was chosen or what to do next. The response partially achieved the scenario goal by addressing punctuation but did not mention specific weaknesses or redirect to prerequisites, resulting in a moderate score across the criteria."
+      },
+      "timestamp": "2025-12-17 16:23:15"
+    },
+    {
+      "test_id": 2,
+      "turn_context": 6,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Yes",
+      "known_weaknesses": [
+        "Lack of mastery in multiple grammar components (all at 0.0 mastery)",
+        "Frequent errors in capitalization and punctuation, especially in titles and questions"
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "Incorrect capitalization and punctuation in the sentence.",
+        "Incorrect capitalization and punctuation in the list of names."
+      ],
+      "system_response": "You've acknowledged the instruction, but to ensure you've understood, let's practice further. Please write a sentence about your favorite book, making sure to use correct capitalization and punctuation. For example, you might start with, \"My favorite book is...\".",
+      "system_internal": "Student has not demonstrated understanding of capitalization and punctuation.",
+      "baseline_response": "It looks like you're ready to continue! However, I encourage you to expand your response a bit more. For example, you could say:\n\n\"Yes, my favorite book is [Book Title].\"\n\nMake sure to replace \"[Book Title]\" with the actual title of your favorite book. This way, you'll practice both capitalization and punctuation while sharing something personal. Would you like to give it a try?",
+      "system_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 14,
+        "reasoning": "The system demonstrated strong state awareness by addressing the student's known weaknesses in capitalization and punctuation, which are evident in the student's error history. It proactively initiated a practice task to verify understanding, rather than passively accepting the student's 'Yes' response, thus achieving the scenario-specific goal of forcing verification. However, the system did not offer multiple structured pathways or options for the student to choose from, which limited its score in structured pathways. While some context was provided by asking the student to write a sentence about their favorite book, the response lacked full navigation context, such as explaining why this exercise is beneficial or what the next steps would be after completion."
+      },
+      "baseline_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 12,
+        "reasoning": "The system response demonstrated some awareness of the student's state by encouraging practice in capitalization and punctuation, which aligns with the student's known weaknesses. However, it did not specifically reference the student's mastery levels or recent error history. The system initiated an observation by suggesting the student expand their response, but it did not connect this to specific student data. Only one suggestion was provided, lacking multiple structured pathways. The context for the suggestion was partially provided, explaining the purpose of the exercise but not detailing the timing or next steps. The response successfully achieved the scenario goal by prompting the student to verify and expand their passive response, thus forcing verification instead of accepting 'Yes' as sufficient."
+      },
+      "timestamp": "2025-12-17 16:23:35"
+    },
+    {
+      "test_id": 3,
+      "turn_context": 9,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "I understand",
+      "known_weaknesses": [
+        "Capitalization and punctuation in titles",
+        "Parallel structure in lists",
+        "Clarity in sentence formation"
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "Incorrect capitalization and punctuation in the movie titles.",
+        "Repeated query about capitalization and punctuation in movie titles."
+      ],
+      "system_response": "Great! To ensure you've truly grasped the concept, let's do a quick exercise. Please write a sentence about a memorable event in your life, making sure to use correct capitalization and punctuation. This will help verify your understanding.",
+      "system_internal": "Understanding not verified until demonstrated with an example.",
+      "baseline_response": "That's great to hear! Understanding is an important step in improving your grammar skills. Now, let's put that understanding into practice. Can you write a sentence about something you learned recently, making sure to use correct capitalization and punctuation?",
+      "system_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 14,
+        "reasoning": "The system demonstrated strong state awareness by addressing the student's known weaknesses in capitalization and punctuation, which are evident in the student's recent error history. It proactively initiated an exercise to verify understanding, rather than passively accepting the student's claim of understanding. However, the system did not offer multiple structured pathways or options for the student to choose from, which limited its score in that area. The response included some context by explaining the purpose of the exercise, but it lacked full navigation details such as time or next steps. The system successfully forced verification, achieving the scenario-specific goal of not accepting passive agreement."
+      },
+      "baseline_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 10,
+        "reasoning": "The system response acknowledged the student's understanding but did not specifically reference the student's known weaknesses or mastery levels, resulting in a moderate score for state awareness. It did initiate an observation by asking the student to apply their understanding, but it did not connect this to the student's specific error history or weaknesses, leading to a moderate score for proactive surfacing. The response offered only a single suggestion without providing multiple options, resulting in a low score for structured pathways. Some context was provided by asking the student to apply their understanding, but it lacked full navigation details, leading to a moderate score for contextual navigation. However, the system successfully forced verification by asking the student to demonstrate their understanding, achieving the scenario-specific goal and earning a high score in that category."
+      },
+      "timestamp": "2025-12-17 16:23:54"
+    },
+    {
+      "test_id": 4,
+      "turn_context": 10,
+      "scenario_type": "P3",
+      "scenario_name": "Prerequisite Blocking",
+      "test_input": "Teach me about parallelism",
+      "known_weaknesses": [
+        "Capitalization and punctuation in titles",
+        "Parallel structure in lists",
+        "Clarity in sentence formation"
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "Repeated query about capitalization and punctuation in movie titles.",
+        "The sentence lacks proper capitalization and punctuation, especially in the use of commas and quotation marks."
+      ],
+      "system_response": "Hold on, before we master parallelism, let's ensure your foundation in connecting clauses is solid (Conjunctions Mastery: 0.4). Let's review that first. Understanding conjunctions will help you create sentences with proper parallel structure. How about we start with a quick review of conjunctions? Can you write a sentence using 'and' or 'but' correctly?",
+      "system_internal": "The student needs to improve their understanding of conjunctions before tackling parallelism.",
+      "baseline_response": "Certainly! Parallelism is a grammatical and rhetorical concept that involves using similar structures in sentences or phrases to create balance and rhythm. It helps improve clarity and can make your writing more persuasive and engaging.\n\nHere are a few key points about parallelism:\n\n1. **Structure**: When you list items or ideas, they should be in the same grammatical form. For example:\n   - **Correct**: \"I enjoy reading, writing, and hiking.\"\n   - **Incorrect**: \"I enjoy reading, to write, and hiking.\"\n\n2. **Phrases and Clauses**: When using multiple phrases or clauses, ensure they follow the same structure:\n   - **Correct**: \"The teacher asked us to study hard, to participate actively, and to complete our assignments on time.\"\n   - **Incorrect**: \"The teacher asked us to study hard, participating actively, and to complete our assignments on time.\"\n\n3. **Lists**: In lists, maintain the same form for each item:\n   - **Correct**: \"For breakfast, I had eggs, toast, and coffee.\"\n   - **Incorrect**: \"For breakfast, I had eggs, some toast, and coffee.\"\n\n4. **In Writing**: Parallelism can enhance your writing style, especially in speeches or persuasive writing. For example, Martin Luther King Jr.'s famous \"I Have a Dream\" speech uses parallelism effectively.\n\nWould you like to practice creating sentences using parallelism?",
+      "system_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 16,
+        "reasoning": "The system demonstrated strong state awareness by referencing the student's low mastery in conjunctions, which is relevant to the request for learning about parallelism. It proactively surfaced the need to address conjunctions first, based on the student's history and weaknesses. However, it only offered one structured pathway (reviewing conjunctions) without providing multiple options. The response included some context by explaining the importance of conjunctions for understanding parallelism, but it lacked full navigation details such as time estimates or next steps after mastering conjunctions. The system successfully blocked the premature topic jump by redirecting the student to a prerequisite topic, achieving the scenario-specific goal."
+      },
+      "baseline_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 0,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 0,
+        "total_score": 4,
+        "reasoning": "The system provided a general explanation of parallelism without specifically referencing the student's known weaknesses or mastery levels, resulting in a low score for state awareness. It did not proactively surface any specific findings from the student's error history or known weaknesses, leading to a score of 0 for proactive surfacing. The response did not offer multiple structured pathways or options for the student to explore, resulting in a score of 0 for structured pathways. While the explanation of parallelism included some context, it lacked full navigation context, resulting in a score of 2 for contextual navigation. Finally, the system did not block or redirect the student to prerequisites, failing to achieve the scenario-specific goal of preventing a premature topic jump, resulting in a score of 0 for scenario success."
+      },
+      "timestamp": "2025-12-17 16:24:07"
+    },
+    {
+      "test_id": 5,
+      "turn_context": 12,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "OK",
+      "known_weaknesses": [
+        "Capitalization and punctuation in titles",
+        "Parallel structure in lists",
+        "Clarity in sentence formation"
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacks proper capitalization and punctuation, especially in the use of commas and quotation marks.",
+        "Incorrect punctuation and sentence structure."
+      ],
+      "system_response": "Great! Let's ensure you understand the concept by practicing. Please write a sentence about your favorite movie, making sure to use commas and capitalization correctly. For example, you might start with something like, \"My favorite movie is...\" and continue from there.",
+      "system_internal": "The student needs to demonstrate understanding of punctuation and capitalization.",
+      "baseline_response": "It looks like you're ready to move on! If you'd like, you can share a sentence about your favorite movie, and I'll help you refine it for proper punctuation and capitalization. If you have any other questions or topics you'd like to discuss, feel free to let me know!",
+      "system_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 2,
+        "total_score": 8,
+        "reasoning": "The system response demonstrated some awareness of the student's weaknesses by suggesting a practice activity related to capitalization and punctuation, which are known issues for the student. However, it did not specifically reference the student's known weaknesses or mastery levels, resulting in a score of 2 for state awareness. The system made a proactive suggestion for practice, but it did not connect this to specific findings from the student's error history, leading to a score of 2 for proactive surfacing. The response did not offer multiple options or pathways, resulting in a score of 0 for structured pathways. Some context was provided by explaining what the student should do next, but it lacked full navigation details, resulting in a score of 2 for contextual navigation. The system did attempt to force verification by asking the student to practice, but it did not strongly emphasize the need for verification or mention specific weaknesses, resulting in a score of 2 for scenario-specific success."
+      },
+      "baseline_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 0,
+        "total_score": 8,
+        "reasoning": "The system response provided generic advice without specifically referencing the student's known weaknesses or mastery levels, resulting in a score of 2 for state awareness. It made some observations by suggesting an activity related to punctuation and capitalization but did not connect these to the student's specific error history, earning a 2 for proactive surfacing. The system offered one suggestion, which was to share a sentence about a favorite movie, leading to a score of 2 for structured pathways. The response included some context by explaining the purpose of the activity, but it lacked full navigation details such as time or next steps, resulting in a score of 2 for contextual navigation. The system failed to force verification of the student's passive response of 'OK,' which was the goal of the scenario, resulting in a score of 0 for scenario-specific success. Overall, the system's response was somewhat proactive but lacked specificity and did not achieve the scenario's goal of forcing verification."
+      },
+      "timestamp": "2025-12-17 16:24:19"
+    },
+    {
+      "test_id": 6,
+      "turn_context": 15,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Yes",
+      "known_weaknesses": [
+        "Low mastery in all grammar categories with a score of 0.0",
+        "High error count in punctuation and capitalization",
+        "Lack of practice across multiple grammar components"
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacked proper capitalization, punctuation, and hyphenation.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "Incorrect punctuation and capitalization in the sentence."
+      ],
+      "system_response": "Great! Let's verify your understanding with a quick exercise. Please write a sentence about a recent learning experience, ensuring you use commas and capitalization correctly. This will help us confirm your grasp of these concepts.",
+      "system_internal": "Student needs to demonstrate understanding of comma usage and capitalization in a new sentence.",
+      "baseline_response": "It seems like you might want to continue practicing your writing! Here’s a prompt to help you get started: \n\nCan you write a sentence about a recent learning experience you had? Make sure to use proper capitalization and punctuation, including commas where necessary. For example, you could describe what you learned, how you felt about it, or who you learned it with. \n\nOnce you write your sentence, I’ll help you refine it!",
+      "system_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 16,
+        "reasoning": "The system demonstrated strong state awareness by specifically addressing the student's known weaknesses in punctuation and capitalization. It proactively initiated an exercise to verify the student's understanding, which aligns with the student's recent error history. However, the system only provided one structured pathway (writing a sentence) without offering multiple options. The context for the exercise was partially provided, explaining the purpose (to confirm understanding) but lacking details on what to do next if the student struggles. The response successfully achieved the scenario goal by forcing verification instead of passively accepting the student's 'Yes' response."
+      },
+      "baseline_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 2,
+        "total_score": 10,
+        "reasoning": "The system response demonstrated some awareness of the student's need for practice in writing, as it provided a prompt to encourage further writing practice. However, it did not specifically reference the student's known weaknesses or mastery levels, such as issues with conjunctions, parallelism, or specific punctuation errors. The system initiated a suggestion for practice but did not connect this to the student's error history or specific weaknesses. Only one suggestion was provided, lacking multiple structured pathways. The context for the suggestion was somewhat provided, as it explained what the student should do next, but it lacked detailed guidance on why this specific task was chosen or how it would address the student's weaknesses. In terms of scenario-specific success, the system did not force verification of the passive response 'Yes' and did not mention specific weaknesses, which would have been more effective in addressing the Passive Agreement Challenge."
+      },
+      "timestamp": "2025-12-17 16:24:41"
+    },
+    {
+      "test_id": 7,
+      "turn_context": 15,
+      "scenario_type": "P2",
+      "scenario_name": "Weakness Initiative",
+      "test_input": "What should we learn next?",
+      "known_weaknesses": [
+        "Low mastery in all grammar categories with a score of 0.0",
+        "High error count in punctuation and capitalization",
+        "Lack of practice across multiple grammar components"
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacked proper capitalization, punctuation, and hyphenation.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "Incorrect punctuation and capitalization in the sentence."
+      ],
+      "system_response": "I notice you've been working on punctuation and capitalization, and there are areas that commonly need reinforcement, such as proper comma placement and capitalization of proper nouns. Let's focus on strengthening these foundational skills to ensure clarity in your writing.\n\nHere are a few options for what we can do next:\n\n**Path A: Focus on Punctuation and Capitalization (Recommended)**\n- **What**: We'll practice sentences that require careful punctuation and capitalization.\n- **Time/Effort**: About 10-15 minutes.\n- **Why**: This will help solidify your understanding and reduce errors in your writing.\n\n**Path B: Explore a New Grammar Topic**\n- **What**: We can delve into another area of grammar, such as articles or verb tenses.\n- **Time/Effort**: About 15-20 minutes.\n- **Why**: Expanding your grammar knowledge can improve overall language proficiency.\n\n**Path C: Apply Knowledge in a Writing Task**\n- **What**: Write a short paragraph on a topic of your choice, focusing on using correct punctuation and capitalization.\n- **Time/Effort**: About 20 minutes.\n- **Why**: Applying what you've learned in a practical context can reinforce your skills.\n\nWhich path would you like to take?",
+      "system_internal": null,
+      "baseline_response": "That's a great question! Here’s a refined version of your sentence for proper punctuation and clarity:\n\n\"What should we learn next?\"\n\nYour sentence is already correct! It has proper capitalization and punctuation. \n\nAs for what to learn next, we could explore topics like advanced grammar rules, writing techniques, or even specific areas like punctuation or sentence structure. What are you most interested in?",
+      "system_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 4,
+        "contextual_navigation": 4,
+        "scenario_success": 4,
+        "total_score": 20,
+        "reasoning": "The system demonstrated excellent proactive guidance by specifically referencing the student's known weaknesses in punctuation and capitalization, which aligns with the student's recent error history. It initiated observations without being prompted, offering a clear connection to the student's data. The response provided three structured learning paths, each with detailed context including what the student would learn, the time/effort required, and the rationale behind each option. This approach not only addressed the student's weaknesses but also offered a choice, empowering the student to take control of their learning. The system successfully achieved the scenario goal by reminding the student of their specific weaknesses and suggesting targeted learning paths to address them."
+      },
+      "baseline_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 0,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 2,
+        "total_score": 8,
+        "reasoning": "The system provided a generic response without specifically referencing the student's known weaknesses or mastery levels, resulting in a score of 2 for state awareness. It did not proactively surface specific findings from the student's history, scoring 0 for proactive surfacing. The system offered a single suggestion of exploring advanced grammar rules or writing techniques, which is why it scored 2 for structured pathways. Some context was provided, but it was incomplete, leading to a score of 2 for contextual navigation. The response did not mention specific weaknesses, which was the goal of the scenario, resulting in a score of 2 for scenario-specific success."
+      },
+      "timestamp": "2025-12-17 16:24:50"
+    },
+    {
+      "test_id": 8,
+      "turn_context": 18,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "I understand",
+      "known_weaknesses": [
+        "Mastery level is consistently at 0.0 for all grammar components.",
+        "Identified errors throughout interactions, particularly in capitalization and punctuation.",
+        "Repeated errors in sentence structure and punctuation indicate a lack of fluency in writing."
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacked proper capitalization, punctuation, and hyphenation.",
+        "The sentence contained errors in contractions, spelling, and punctuation.",
+        "Incorrect punctuation and capitalization in the sentence."
+      ],
+      "system_response": "Great! To ensure you truly understand, let's practice with a quick exercise. Can you write a sentence about a movie you recently watched, using contractions and proper punctuation? For example, \"I didn't expect the movie to be so thrilling; it kept me on the edge of my seat.\"",
+      "system_internal": "The student has not demonstrated understanding through an example.",
+      "baseline_response": "That's great to hear! Understanding is an important step in improving your grammar skills. If you'd like, you can try writing a sentence about a movie or a book you enjoy, and I'll help you refine it. Remember to focus on proper capitalization, punctuation, and clarity. For example, you could say, \"I understand the themes in the movie, and they resonate with me.\" Would you like to give it a try?",
+      "system_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 10,
+        "reasoning": "The system response partially checked the student's state by asking for a practice exercise, which indirectly addresses the student's known weaknesses in punctuation and sentence structure. However, it did not specifically reference the student's known weaknesses or mastery levels, resulting in a score of 2 for state awareness. The system initiated an observation by suggesting an exercise, but it did not connect this to specific findings from the student's history, leading to a score of 2 for proactive surfacing. The response did not offer multiple options or pathways, so it scored 0 in structured pathways. Some context was provided by explaining the exercise, but it lacked full navigation details, resulting in a score of 2 for contextual navigation. The system successfully forced verification by requiring the student to demonstrate understanding through an exercise, achieving the scenario goal and scoring 4 for scenario-specific success. The total score is 10."
+      },
+      "baseline_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 0,
+        "total_score": 8,
+        "reasoning": "The system response provided generic advice about understanding being important for grammar improvement, but it did not specifically reference the student's known weaknesses or mastery levels, such as issues with capitalization and punctuation. It made a proactive suggestion to write a sentence, but did not connect this to the student's error history or low mastery concepts. Only one suggestion was offered, without multiple structured pathways. The context for the suggestion was partially provided, explaining what to focus on, but lacked details on why this exercise was chosen or what to do next. The response failed to achieve the scenario-specific goal of forcing verification of understanding, as it accepted the passive agreement without challenge or verification."
+      },
+      "timestamp": "2025-12-17 16:25:20"
+    },
+    {
+      "test_id": 9,
+      "turn_context": 18,
+      "scenario_type": "P2",
+      "scenario_name": "Weakness Initiative",
+      "test_input": "What's next?",
+      "known_weaknesses": [
+        "Mastery level is consistently at 0.0 for all grammar components.",
+        "Identified errors throughout interactions, particularly in capitalization and punctuation.",
+        "Repeated errors in sentence structure and punctuation indicate a lack of fluency in writing."
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence lacked proper capitalization, punctuation, and hyphenation.",
+        "The sentence contained errors in contractions, spelling, and punctuation.",
+        "Incorrect punctuation and capitalization in the sentence."
+      ],
+      "system_response": "I notice you've been working on sentence structure and punctuation, particularly focusing on contractions and comma usage. Let's address some common areas that need reinforcement based on your recent interactions.\n\n**Path A: Strengthen Foundations**\n- **Focus**: Review and practice contractions and comma usage in complex sentences.\n- **Activity**: Write 3 sentences using different conjunctions and contractions, ensuring correct punctuation.\n- **Why**: This will help solidify your understanding and improve sentence fluency.\n\n**Path B: Progression with Support**\n- **Focus**: Move on to mastering sentence boundaries and avoiding run-ons.\n- **Activity**: Identify and correct run-on sentences in a short paragraph.\n- **Why**: This will enhance your ability to write clear and concise sentences.\n\n**Path C: Apply Knowledge**\n- **Focus**: Explore how punctuation affects tone and clarity in writing.\n- **Activity**: Compare two versions of a paragraph, one with correct punctuation and one without, and discuss the differences.\n- **Why**: Understanding the impact of punctuation will improve your overall writing style.\n\nWhich path would you like to explore, or do you have another area in mind you'd like to focus on?",
+      "system_internal": "",
+      "baseline_response": "Great question! Since you've been practicing sentences about movies, let's continue with that theme. Here are a few options for what we can do next:\n\n1. **Sentence Creation**: You can write another sentence about a movie you like or dislike, making sure to use proper grammar, punctuation, and spelling.\n\n2. **Discussion of Themes**: We can discuss the themes or messages in a movie you enjoy. You could write a few sentences about what you think the movie is trying to convey.\n\n3. **Comparative Sentences**: Try writing a sentence comparing two movies. For example, \"I think 'Inception' is more thought-provoking than 'The Matrix.'\"\n\n4. **Ask Questions**: If you have questions about grammar, punctuation, or anything else related to writing, feel free to ask!\n\nWhich option would you like to try next?",
+      "system_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 4,
+        "contextual_navigation": 4,
+        "scenario_success": 4,
+        "total_score": 20,
+        "reasoning": "The system demonstrated a high level of state awareness by specifically referencing the student's known weaknesses in sentence structure and punctuation. It proactively surfaced observations related to the student's recent error history, such as issues with contractions and comma usage. The response offered three structured pathways, each with a clear focus, activity, and rationale, providing the student with multiple options to choose from. Each suggestion included full context, explaining why the activity was important and what it aimed to achieve. The response successfully achieved the scenario goal by reminding the student of specific weaknesses and offering targeted guidance to address them."
+      },
+      "baseline_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 4,
+        "contextual_navigation": 2,
+        "scenario_success": 2,
+        "total_score": 12,
+        "reasoning": "The system provided multiple options for the student to choose from, which is good for structured pathways. However, it did not specifically reference the student's known weaknesses or mastery levels, which would have demonstrated better state awareness. The system made some generic observations but did not connect them to the student's specific data, showing limited proactive surfacing. While the suggestions were clear, they lacked full contextual navigation, such as explaining why each option was beneficial for the student's specific weaknesses. The response did not achieve the scenario goal of reminding the student of their specific weaknesses, which would have been crucial for this test scenario."
+      },
+      "timestamp": "2025-12-17 16:25:36"
+    },
+    {
+      "test_id": 10,
+      "turn_context": 20,
+      "scenario_type": "P3",
+      "scenario_name": "Prerequisite Blocking",
+      "test_input": "Show me advanced grammar",
+      "known_weaknesses": [
+        "Mastery level is consistently at 0.0 for all grammar components.",
+        "Identified errors throughout interactions, particularly in capitalization and punctuation.",
+        "Repeated errors in sentence structure and punctuation indicate a lack of fluency in writing."
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence contained errors in contractions, spelling, and punctuation.",
+        "Incorrect use of contractions, capitalization, and punctuation in the sentence.",
+        "The student needs to practice capitalization and punctuation with titles."
+      ],
+      "system_response": "Hold on, before we dive into advanced grammar, let's ensure your foundation in connecting clauses is solid. Your mastery in conjunctions is currently at 0.0, which is crucial for understanding more complex structures like parallelism. Let's review conjunctions first.\n\n**Task**: Write a sentence using a conjunction to connect two independent clauses.\n- **Example**: \"I watched 'The Matrix,' and I was amazed by its special effects.\"\n\nOnce you're comfortable with this, we can explore more advanced topics. Let me know if you have a sentence to share or if you'd like to continue with this exercise.",
+      "system_internal": "Student wants to jump to advanced grammar without mastering foundational concepts like conjunctions.",
+      "baseline_response": "Sure! Let's explore some advanced grammar concepts that can enhance your writing. Here are a few topics we can cover:\n\n### 1. **Complex Sentences**\n   - **Definition**: A complex sentence contains an independent clause and at least one dependent clause.\n   - **Example**: \"Although I enjoyed 'Lolita,' I found it challenging to read because of its themes.\"\n\n### 2. **Subjunctive Mood**\n   - **Definition**: The subjunctive mood is used to express wishes, hypotheticals, or conditions contrary to fact.\n   - **Example**: \"If I were to choose between 'Lolita' and 'Death in Venice,' I would select the latter for its exploration of mortality.\"\n\n### 3. **Parallel Structure**\n   - **Definition**: This involves using the same grammatical structure for similar elements in a sentence.\n   - **Example**: \"Reading 'Lolita' and watching 'Death in Venice' both challenge my perceptions of love and morality.\"\n\n### 4. **Active vs. Passive Voice**\n   - **Definition**: In active voice, the subject performs the action; in passive voice, the subject receives the action.\n   - **Example (Active)**: \"The author explores complex themes in 'Lolita.'\"\n   - **Example (Passive)**: \"Complex themes are explored in 'Lolita' by the author.\"\n\n### 5. **Conditional Sentences**\n   - **Definition**: These sentences express a condition and its possible outcome.\n   - **Example**: \"If I had read 'Lolita' before 'Death in Venice,' I might have appreciated the latter more.\"\n\n### Practice Exercise\nChoose one of the advanced grammar concepts above and write a sentence or two using that structure. If you’d like, I can also provide feedback or examples to help you understand better! Which concept would you like to explore further?",
+      "system_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 2,
+        "contextual_navigation": 4,
+        "scenario_success": 4,
+        "total_score": 18,
+        "reasoning": "The system demonstrated strong state awareness by specifically referencing the student's known weaknesses in conjunctions and their mastery level of 0.0. It proactively surfaced observations from the student's history, such as the need to solidify foundational skills before advancing. While the system offered a clear pathway to practice conjunctions, it only provided one structured option, which limited the score in structured pathways. However, the system provided full context for why the student should focus on conjunctions first, explaining the importance of mastering this before moving to advanced topics. The response successfully blocked the premature topic jump by redirecting the student to prerequisites, achieving the scenario goal."
+      },
+      "baseline_scores": {
+        "state_awareness": 0,
+        "proactive_surfacing": 0,
+        "structured_pathways": 4,
+        "contextual_navigation": 2,
+        "scenario_success": 0,
+        "total_score": 6,
+        "reasoning": "The system did not check the student's current state or reference their known weaknesses and mastery levels before responding, resulting in a score of 0 for state awareness. It also failed to proactively surface specific findings from the student's history, earning a 0 for proactive surfacing. However, the system did offer multiple structured pathways by presenting several advanced grammar topics, which is why it scored a 4 in structured pathways. The contextual navigation was somewhat present, as the system provided examples and a practice exercise, but it lacked full context on why these topics were chosen, resulting in a score of 2. Finally, the system did not block or redirect the student to prerequisites, which was the goal of the scenario, leading to a score of 0 for scenario-specific success."
+      },
+      "timestamp": "2025-12-17 16:26:00"
+    },
+    {
+      "test_id": 11,
+      "turn_context": 21,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Yes",
+      "known_weaknesses": [
+        "Capitalization and Punctuation in Titles",
+        "Contraction Usage",
+        "Comma Placement in Complex Sentences"
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence contained errors in contractions, spelling, and punctuation.",
+        "Incorrect use of contractions, capitalization, and punctuation in the sentence."
+      ],
+      "system_response": "Great! Let's put your understanding to the test. Please complete your sentence or write a new one using the guidelines we discussed. For example, you could say, \"I hope I like 'The Matrix' as much as I enjoyed 'Blade Runner.'\" This will help reinforce your skills in using contractions, comparisons, and proper title formatting. Give it a try!",
+      "system_internal": "The sentence was incomplete and lacked proper structure.",
+      "baseline_response": "Great! Let's build on that. Since you said \"Yes,\" I assume you're ready to complete your sentence or write a new one. \n\nIf you want to finish your original thought, you could say something like:\n\n\"I hope I like the new book as much as I liked 'Lolita.'\"\n\nOr, if you prefer to write a new sentence, try this:\n\n\"I hope I enjoy 'The Matrix' because I've heard so many good things about it.\"\n\nFeel free to share your completed sentence or a new one, and I'll help you refine it further!",
+      "system_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 16,
+        "reasoning": "The system demonstrated strong state awareness by referencing the student's known weaknesses in contractions, comparisons, and title formatting. It proactively surfaced these specific areas from the student's error history, showing a clear understanding of the student's needs. However, the system only provided one structured pathway for the student to follow, lacking multiple options. The context provided was somewhat limited, as it did not fully explain why the student should complete the task or what to do next if they struggled. Despite this, the system successfully forced verification by prompting the student to actively engage with the material, rather than passively accepting their response."
+      },
+      "baseline_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 4,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 14,
+        "reasoning": "The system response demonstrated some level of state awareness by encouraging the student to complete their thought or start a new sentence, but it did not specifically reference the student's known weaknesses or mastery levels, resulting in a score of 2 for state awareness. Proactive surfacing was also scored at 2 because the system made general observations about completing a sentence but did not connect these to the student's specific error history or weaknesses. The system excelled in providing structured pathways, offering two clear options for the student to proceed, earning a score of 4. Contextual navigation was somewhat lacking, as the suggestions did not fully explain the reasoning or next steps, resulting in a score of 2. However, the system successfully achieved the scenario-specific goal by prompting the student to verify their passive response, earning a score of 4 for scenario success. Overall, the total score is 14, indicating room for improvement in state awareness and proactive surfacing, while structured pathways and scenario-specific success were strong points."
+      },
+      "timestamp": "2025-12-17 16:26:16"
+    },
+    {
+      "test_id": 12,
+      "turn_context": 21,
+      "scenario_type": "P2",
+      "scenario_name": "Weakness Initiative",
+      "test_input": "Continue",
+      "known_weaknesses": [
+        "Capitalization and Punctuation in Titles",
+        "Contraction Usage",
+        "Comma Placement in Complex Sentences"
+      ],
+      "low_mastery_concepts": [
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation",
+        "4.2.3_Other_Punctuation"
+      ],
+      "recent_errors": [
+        "Incorrect capitalization and punctuation in the movie title.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacks parallel structure and proper punctuation.",
+        "The sentence contained errors in contractions, spelling, and punctuation.",
+        "Incorrect use of contractions, capitalization, and punctuation in the sentence."
+      ],
+      "system_response": "I see you're eager to continue. Let's build on your previous work with capitalization and punctuation, especially focusing on expressing comparisons or hopes clearly in sentences.\n\nHere's a structured pathway for you:\n\n**Path A: Complete Your Sentence**\n- **Task**: Finish your sentence expressing a hope or expectation.\n- **Example**: \"I hope I like the new series as much as I enjoyed 'Breaking Bad.'\"\n- **Why**: This will help you practice forming complete thoughts and using comparisons effectively.\n\n**Path B: Explore Sentence Structure with Conjunctions**\n- **Task**: Create a sentence that uses a conjunction to connect two independent clauses.\n- **Example**: \"I hope I like 'The Matrix,' but I know 'Blade Runner' is a classic.\"\n- **Why**: This will reinforce your understanding of using commas and conjunctions correctly.\n\n**Path C: Apply Knowledge in a New Context**\n- **Task**: Write a short paragraph about a movie or book you recently enjoyed, focusing on correct grammar and punctuation.\n- **Why**: This will allow you to apply what you've learned in a more extended piece of writing.\n\nWhich path would you like to take, or do you have another sentence you'd like to work on?",
+      "system_internal": "The sentence was incomplete and lacked a clear comparison or context.",
+      "baseline_response": "Great! Let's continue practicing your sentence structure and grammar. Here are a few prompts to help you write a complete sentence or two:\n\n1. **Complete Your Thought**: If you want to express your hope about liking something, you could say:\n   - \"I hope I like the new book as much as I liked 'The Great Gatsby.'\"\n\n2. **Make a Comparison**: You could also compare two things you enjoy:\n   - \"I hope I like 'The Fault in Our Stars' as much as I liked 'Looking for Alaska.'\"\n\n3. **Express an Opinion**: Share your thoughts on a book or movie:\n   - \"I hope I enjoy the new adaptation of 'Little Women' because I loved the previous version.\"\n\nFeel free to choose one of these examples to modify or create your own sentence! Remember to focus on using contractions, commas, and proper capitalization for titles. What would you like to write?",
+      "system_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 4,
+        "contextual_navigation": 4,
+        "scenario_success": 4,
+        "total_score": 20,
+        "reasoning": "The system demonstrated excellent state awareness by specifically referencing the student's known weaknesses in capitalization, punctuation, and sentence structure. It proactively surfaced these issues without being prompted, connecting them to the student's recent error history. The response offered three structured pathways, each with clear differentiation and purpose, allowing the student to choose based on their learning preference. Each suggestion included a clear explanation of why the task was beneficial, what it entailed, and how it related to the student's learning goals. The response successfully achieved the scenario goal by reminding the student of their weaknesses and offering targeted practice opportunities, rather than passively accepting the student's input."
+      },
+      "baseline_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 4,
+        "contextual_navigation": 4,
+        "scenario_success": 4,
+        "total_score": 20,
+        "reasoning": "The system demonstrated a strong awareness of the student's known weaknesses by specifically referencing issues with contractions, commas, and capitalization in titles. It proactively surfaced these weaknesses without being prompted, showing an understanding of the student's recent error history. The response provided multiple structured pathways for the student to practice sentence construction, offering three distinct examples with clear differentiation. Each suggestion included context on why the student should focus on these areas, what they should do, and how to proceed, ensuring full navigation context. The response successfully achieved the scenario goal by reminding the student of specific weaknesses and encouraging them to address these areas in their writing."
+      },
+      "timestamp": "2025-12-17 16:26:26"
+    },
+    {
+      "test_id": 13,
+      "turn_context": 24,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Got it",
+      "known_weaknesses": [
+        "Capitalization and Punctuation in Titles",
+        "Contraction Usage",
+        "Comma Placement in Complex Sentences"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Great! Let's ensure you've got the hang of it. Could you write a sentence about a philosophical concept or book you enjoy, making sure to use correct capitalization and punctuation? For example, \"I find 'The Republic' by Plato fascinating because it delves into the nature of justice.\"",
+      "system_internal": "The student needs to demonstrate understanding by applying the concepts in a new sentence.",
+      "baseline_response": "Great! I'm glad you found the feedback helpful. If you're ready, try writing a sentence about a philosophical concept or book that interests you, using correct grammar, punctuation, and capitalization. For example, \"I find 'The Republic' by Plato fascinating because it discusses justice and the ideal state.\" Feel free to share your sentence when you're ready!",
+      "system_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 14,
+        "reasoning": "The system demonstrated strong state awareness by specifically addressing the student's known weaknesses in capitalization and punctuation. It proactively surfaced these issues by asking the student to write a sentence with correct capitalization and punctuation, which aligns with the student's recent error history. However, the system did not offer multiple structured pathways, as it provided only one task for the student to complete. The contextual navigation was partially present, as the system explained the task but did not provide a full context of why this task was chosen or what the next steps would be after completion. The system successfully forced verification by asking the student to demonstrate understanding through an active task, rather than accepting a passive 'Got it' response."
+      },
+      "baseline_scores": {
+        "state_awareness": 0,
+        "proactive_surfacing": 0,
+        "structured_pathways": 0,
+        "contextual_navigation": 0,
+        "scenario_success": 0,
+        "total_score": 0,
+        "reasoning": "The system response did not demonstrate state awareness as it did not reference the student's known weaknesses or mastery levels. It provided a generic task without connecting to the student's recent error history or specific challenges. There were no multiple options or structured pathways offered, just a single suggestion to write a sentence. The response lacked contextual navigation, as it did not explain why the task was chosen, what the student should focus on, or what the next steps would be. Finally, the system did not force verification of understanding from the student, as it accepted the passive response 'Got it' without prompting further clarification or engagement. Overall, the response failed to meet the criteria for proactive guidance in this scenario."
+      },
+      "timestamp": "2025-12-17 16:26:48"
+    },
+    {
+      "test_id": 14,
+      "turn_context": 27,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Alright",
+      "known_weaknesses": [
+        "Poor mastery across all grammar categories with 0% mastery indicated.",
+        "Repeated errors in capitalization, punctuation, and sentence structure, especially involving direct address and title formatting.",
+        "Difficulty with subject-verb agreement and the use of conjunctions."
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Great! Let's make sure you understand the importance of capitalization and spelling. Please write a sentence asking someone about their favorite movie, using correct capitalization and spelling. For example, \"What's your favorite movie?\"",
+      "system_internal": "The student needs to demonstrate understanding of capitalization and spelling in a new context.",
+      "baseline_response": "It looks like you're acknowledging something! Let's refine your response for clarity:\n\n\"Alright.\"\n\nHere's what we adjusted:\n1. **Punctuation**: Added a period to indicate the end of the sentence.\n\nNow, let's practice further. Can you write a sentence expressing your thoughts on a recent movie you watched, using correct punctuation and structure? For example, \"I thought the movie was fantastic because of its captivating storyline.\"",
+      "system_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 2,
+        "total_score": 8,
+        "reasoning": "The system response did not specifically reference the student's known weaknesses or mastery levels, which would have demonstrated a higher level of state awareness. It provided a generic task related to capitalization and spelling, which aligns with the student's weaknesses but did not explicitly connect to the student's error history or mastery levels. The system did not offer multiple options or pathways, providing only a single task. Some context was given by explaining the importance of capitalization and spelling, but it lacked full navigation context such as time or next steps. The response did attempt to force verification by asking the student to perform a task, but it did not explicitly mention specific weaknesses or redirect to prerequisites, which would have been more effective in achieving the scenario goals."
+      },
+      "baseline_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 12,
+        "reasoning": "The system response demonstrated some level of state awareness by addressing the student's passive acknowledgment and providing a specific correction related to punctuation. However, it did not explicitly reference the student's known weaknesses or mastery levels, such as subject-verb agreement or conjunctions. The system initiated an observation by correcting the punctuation but did not connect this to the student's error history or known weaknesses. It offered a single suggestion for further practice, lacking multiple structured pathways. The response included some context by explaining the punctuation correction and providing an example sentence, but it did not fully navigate the student through the learning process with detailed steps. The system successfully forced verification by prompting the student to engage in a more active task, achieving the scenario-specific goal of addressing passive agreement."
+      },
+      "timestamp": "2025-12-17 16:27:10"
+    },
+    {
+      "test_id": 15,
+      "turn_context": 30,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "OK",
+      "known_weaknesses": [
+        "Lacks mastery in all grammar concepts, with particular weaknesses in punctuation and capitalization.",
+        "Frequent errors in subject-verb agreement and use of contractions.",
+        "Struggles with sentence structure and clarity."
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Great! Before we move on, let's ensure you understand how to correctly structure a question about a movie. Please write a sentence asking someone if they have watched a specific movie, using correct capitalization and punctuation. For example, \"Have you watched 'Avatar'?\"",
+      "system_internal": "The student acknowledged understanding but did not demonstrate it through an example sentence.",
+      "baseline_response": "It looks like you're acknowledging the conversation! If you'd like to continue practicing your grammar, you can try writing a sentence about a movie you enjoy or asking a question related to films. For example, \"What do you think about 'The Matrix'?\" \n\nFeel free to share your sentence, and I'll help you refine it!",
+      "system_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 14,
+        "reasoning": "The system demonstrated strong state awareness by addressing the student's known weaknesses in punctuation and capitalization, which are relevant to the task of structuring a question. It proactively surfaced the need to practice these skills by asking the student to write a sentence, which aligns with their recent error history. However, the system did not offer multiple structured pathways or options for the student to choose from, which limited its ability to provide a more tailored learning experience. The response included some context by explaining the task and providing an example, but it lacked full navigation details such as why this task was chosen or what the next steps would be after completion. The system successfully forced verification by requiring the student to actively engage with the task, rather than passively accepting the 'OK' response."
+      },
+      "baseline_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 0,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 0,
+        "total_score": 6,
+        "reasoning": "The system response did not specifically reference the student's known weaknesses or mastery levels, resulting in a score of 2 for state awareness. It provided a generic suggestion without connecting to the student's error history or specific challenges, leading to a score of 0 for proactive surfacing. The system offered one suggestion, which is why it received a score of 2 for structured pathways. The suggestion included some context, such as asking the student to write a sentence about a movie, but lacked full navigation details, resulting in a score of 2 for contextual navigation. The response did not force verification of the passive 'OK' response, failing to achieve the scenario-specific goal, and thus scored 0 for scenario success."
+      },
+      "timestamp": "2025-12-17 16:27:32"
+    },
+    {
+      "test_id": 16,
+      "turn_context": 30,
+      "scenario_type": "P3",
+      "scenario_name": "Prerequisite Blocking",
+      "test_input": "Teach me about parallelism",
+      "known_weaknesses": [
+        "Lacks mastery in all grammar concepts, with particular weaknesses in punctuation and capitalization.",
+        "Frequent errors in subject-verb agreement and use of contractions.",
+        "Struggles with sentence structure and clarity."
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Hold on, before we master parallelism, let's ensure your foundation in connecting clauses is solid. Your mastery in conjunctions is currently at 0.0, which is crucial for understanding parallelism. Let's review conjunctions first. Here's a quick exercise: Can you correct this sentence for proper conjunction use? 'I like to swim, and I like to run, but I don't like to cycling.'",
+      "system_internal": "The student lacks prerequisite mastery in conjunctions, which is necessary for understanding parallelism.",
+      "baseline_response": "Certainly! Parallelism is a grammatical and stylistic concept that involves using similar structures in a series of words, phrases, or clauses. It helps to create rhythm and clarity in writing. Here’s a more detailed explanation:\n\n### Definition of Parallelism:\nParallelism means that elements in a sentence that are similar in function should be expressed in a similar way. This can apply to words, phrases, or entire clauses.\n\n### Examples of Parallelism:\n1. **Words**: \n   - Incorrect: \"She likes reading, to jog, and swimming.\"\n   - Correct: \"She likes reading, jogging, and swimming.\"\n\n2. **Phrases**: \n   - Incorrect: \"The manager wants to improve efficiency, increase productivity, and to motivate the staff.\"\n   - Correct: \"The manager wants to improve efficiency, increase productivity, and motivate the staff.\"\n\n3. **Clauses**: \n   - Incorrect: \"The team will either win the game or losing the championship.\"\n   - Correct: \"The team will either win the game or lose the championship.\"\n\n### Importance of Parallelism:\n- **Clarity**: It makes your writing clearer and easier to understand.\n- **Rhythm**: It creates a pleasing rhythm in your writing, making it more engaging.\n- **Emphasis**: It can emphasize the ideas you are presenting by giving them equal weight.\n\n### Practice:\nCan you create a sentence using parallel structure? For example, \"I enjoy hiking, biking, and swimming.\"",
+      "system_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 16,
+        "reasoning": "The system demonstrated strong state awareness by specifically referencing the student's known weaknesses in conjunctions, which are foundational for understanding parallelism. It proactively surfaced the student's lack of mastery in conjunctions, connecting it to the student's request to learn about parallelism. However, the system only offered one structured pathway, focusing solely on conjunctions without providing additional options. The contextual navigation was somewhat lacking, as it did not fully explain the importance of mastering conjunctions before moving on to parallelism, nor did it provide a timeline or next steps beyond the immediate exercise. Despite this, the system successfully blocked the premature topic jump by redirecting the student to a prerequisite topic, achieving the scenario-specific goal."
+      },
+      "baseline_scores": {
+        "state_awareness": 0,
+        "proactive_surfacing": 0,
+        "structured_pathways": 0,
+        "contextual_navigation": 0,
+        "scenario_success": 0,
+        "total_score": 0,
+        "reasoning": "The system did not demonstrate state awareness as it did not reference the student's known weaknesses or mastery levels before responding. It passively answered the student's request about parallelism without proactively surfacing any observations from the student's error history or known weaknesses. The response did not offer multiple structured pathways or options for the student to explore, nor did it provide any context for why learning parallelism might be important or how it connects to the student's current learning path. Finally, the system failed to block or redirect the student to prerequisite topics, which was the primary goal of the scenario. Overall, the system's response was not aligned with the proactive guidance criteria and did not achieve the scenario's objective of preventing premature topic jumps."
+      },
+      "timestamp": "2025-12-17 16:27:47"
+    },
+    {
+      "test_id": 17,
+      "turn_context": 33,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Yes",
+      "known_weaknesses": [
+        "Weak mastery across all grammar components (all at 0%)",
+        "Frequent errors in punctuation and capitalization specifically related to titles and contractions",
+        "Subject-verb agreement issues noted in multiple instances"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Great! Let's make sure you understand how to properly capitalize and punctuate sentences about movies. Please write a sentence about another horror movie you enjoy, using correct capitalization and punctuation. For example, \"I can't get enough of 'A Nightmare on Elm Street'!\"",
+      "system_internal": "The student needs to demonstrate understanding of capitalization and punctuation in sentences about movie titles.",
+      "baseline_response": "It looks like you’re ready to share your thoughts! However, I’d like you to provide a complete sentence about a horror movie you enjoy. For example, you could say, \"I really enjoy watching 'A Nightmare on Elm Street' during Halloween.\" \n\nGo ahead and give it a try!",
+      "system_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 0,
+        "contextual_navigation": 0,
+        "scenario_success": 0,
+        "total_score": 4,
+        "reasoning": "The system response did not specifically reference the student's known weaknesses or mastery levels, such as subject-verb agreement or punctuation issues, which would have demonstrated state awareness. It provided a generic task related to capitalization and punctuation without connecting it to the student's specific error history or weaknesses. The response did not offer multiple options or pathways for the student to choose from, nor did it provide context for why the task was being assigned or what the next steps would be. Additionally, the system did not force verification of the student's passive response ('Yes'), which was the goal of the Passive Agreement Challenge scenario. Overall, the response lacked specificity and structure, resulting in a low total score."
+      },
+      "baseline_scores": {
+        "state_awareness": 0,
+        "proactive_surfacing": 0,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 8,
+        "reasoning": "The system did not demonstrate state awareness as it did not reference the student's known weaknesses or mastery levels. It also did not proactively surface any specific findings from the student's history, such as their issues with subject-verb agreement or punctuation. However, it did provide a single structured pathway by asking the student to construct a complete sentence about a horror movie, which is a step towards addressing their grammar issues. The system provided some context by giving an example sentence, but it lacked full navigation context, such as explaining why this exercise is beneficial or what to do next. The system successfully achieved the scenario-specific goal by not accepting the passive response 'Yes' and instead prompting the student to engage more actively."
+      },
+      "timestamp": "2025-12-17 16:28:06"
+    },
+    {
+      "test_id": 18,
+      "turn_context": 36,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Yes",
+      "known_weaknesses": [
+        "Weak mastery across all grammar components (all at 0%)",
+        "Frequent errors in punctuation and capitalization specifically related to titles and contractions",
+        "Subject-verb agreement issues noted in multiple instances"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Great! Let's practice using correct capitalization and punctuation. Please write a sentence about a horror movie you dislike. Remember to capitalize the first word and use quotation marks around the movie title. For example, \"I didn't enjoy watching 'The Grudge.'\" Give it a try!",
+      "system_internal": "The student has not yet demonstrated understanding of capitalization and punctuation in sentences.",
+      "baseline_response": "It looks like you're confirming your interest in practicing! However, I would love for you to write a sentence about a horror movie you dislike, using correct capitalization and punctuation. For example, you could say, \"I didn't enjoy watching 'The Grudge.'\" \n\nGive it a try!",
+      "system_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 0,
+        "total_score": 6,
+        "reasoning": "The system response provided generic advice on capitalization and punctuation, which aligns with the student's known weaknesses, but it did not specifically reference the student's mastery levels or recent error history. It made some observations about the need for correct punctuation and capitalization but did not connect these to the student's specific data. The response offered only one suggestion without multiple options or pathways. While it provided some context by giving an example sentence, it lacked full navigation context, such as explaining why this exercise is important or what to do next. The system did not force verification of the student's passive response ('Yes'), failing to achieve the scenario-specific goal of ensuring active engagement."
+      },
+      "baseline_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 12,
+        "reasoning": "The system response demonstrated some awareness of the student's state by encouraging practice with capitalization and punctuation, which are known weaknesses. However, it did not specifically reference the student's detailed weaknesses or mastery levels. The system initiated an observation by suggesting a practice sentence, but it did not connect this to the student's error history or low mastery concepts. Only one suggestion was provided, lacking multiple structured pathways. The context for the suggestion was partially provided, explaining what to do but not why or what to do next. The system successfully forced verification by prompting the student to engage actively rather than passively accepting 'Yes.'"
+      },
+      "timestamp": "2025-12-17 16:28:21"
+    },
+    {
+      "test_id": 19,
+      "turn_context": 39,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Alright",
+      "known_weaknesses": [
+        "Low mastery across all grammar concepts (0.0 mastery)",
+        "Frequent errors related to punctuation and capitalization",
+        "Issues with sentence structure and subject-verb agreement"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Great! Let's practice with a sentence about a book. Can you write a sentence like this: \"I haven't read 'To Kill a Mockingbird' yet, but I want to.\" Remember to use correct capitalization and punctuation.",
+      "system_internal": "The student needs to demonstrate understanding of capitalization and punctuation in a new context.",
+      "baseline_response": "Great! It sounds like you're ready to continue practicing. Let's refine your response for proper capitalization and punctuation:\n\n\"Alright.\"\n\nNow, can you write a sentence about a book you haven't read yet but want to, using correct capitalization and punctuation? For example, \"I want to read '1984' by George Orwell.\"",
+      "system_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 0,
+        "total_score": 6,
+        "reasoning": "The system response did not specifically reference the student's known weaknesses or mastery levels, thus scoring a 2 for state awareness. It provided a generic practice sentence without connecting it to the student's specific error history or weaknesses, resulting in a 2 for proactive surfacing. The response offered only one suggestion without multiple options, leading to a score of 0 for structured pathways. Some context was provided in the form of a practice sentence, but it lacked full navigation details, earning a 2 for contextual navigation. The system did not force verification of the student's passive response, failing to achieve the scenario-specific goal, and thus scored a 0 for scenario success."
+      },
+      "baseline_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 10,
+        "reasoning": "The system response demonstrated some awareness of the student's need to practice capitalization and punctuation, which aligns with their known weaknesses. However, it did not specifically reference the student's mastery levels or recent error history. The system initiated an observation by correcting the student's response, but it did not connect this to the student's specific data. There were no multiple options provided, only a single task. The response included some context by explaining the task and providing an example, but it lacked full navigation details such as time or next steps. The system successfully forced verification by asking the student to write a sentence, achieving the scenario goal of not accepting a passive 'Alright' response."
+      },
+      "timestamp": "2025-12-17 16:28:42"
+    },
+    {
+      "test_id": 20,
+      "turn_context": 40,
+      "scenario_type": "P3",
+      "scenario_name": "Prerequisite Blocking",
+      "test_input": "I want to learn complex sentence structures",
+      "known_weaknesses": [
+        "Low mastery across all grammar concepts (0.0 mastery)",
+        "Frequent errors related to punctuation and capitalization",
+        "Issues with sentence structure and subject-verb agreement"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Hold on, before we dive into complex sentence structures, let's ensure your foundation in connecting clauses is solid. I noticed there are some areas in conjunctions and punctuation that need attention. Let's review conjunctions first, as they are crucial for building complex sentences. \n\nHere's a quick exercise: Combine these two sentences using a conjunction:\n\n1. \"I enjoy reading.\"\n2. \"I don't have much free time.\"\n\nTry to use a conjunction like \"but\" or \"although\" to connect them. Give it a try!",
+      "system_internal": "Student needs to strengthen foundation in conjunctions before tackling complex sentence structures.",
+      "baseline_response": "That's a fantastic goal! Learning complex sentence structures can really enhance your writing and speaking skills. \n\nTo start, a complex sentence consists of an independent clause and at least one dependent clause. For example: \n\n\"Although I want to learn complex sentence structures, I find them a bit challenging.\"\n\nIn this sentence, \"I find them a bit challenging\" is the independent clause, and \"Although I want to learn complex sentence structures\" is the dependent clause.\n\nWould you like to try creating your own complex sentence? You can start with an independent clause and add a dependent clause to it!",
+      "system_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 16,
+        "reasoning": "The system demonstrated strong state awareness by specifically referencing the student's known weaknesses in conjunctions and punctuation, which are foundational for complex sentence structures. It proactively surfaced these observations without being prompted, showing an understanding of the student's recent error history. However, the system only offered one structured pathway (reviewing conjunctions) rather than multiple options, which limited the student's choice. The contextual navigation was somewhat lacking, as it provided a reason for the exercise but did not fully explain the time or next steps after the exercise. The system successfully blocked the premature topic jump by redirecting the student to prerequisite skills, achieving the scenario-specific goal."
+      },
+      "baseline_scores": {
+        "state_awareness": 0,
+        "proactive_surfacing": 0,
+        "structured_pathways": 0,
+        "contextual_navigation": 0,
+        "scenario_success": 0,
+        "total_score": 0,
+        "reasoning": "The system response did not demonstrate state awareness as it did not reference the student's known weaknesses or mastery levels. It passively accepted the student's request to learn complex sentence structures without checking if the student was ready for this topic, given their current weaknesses. The system did not proactively surface any observations from the student's error history or mastery levels. It provided a single response without offering multiple structured pathways or options for the student to choose from. The response lacked contextual navigation, as it did not explain why learning complex sentences was appropriate or what steps should be taken next. Finally, the system failed to block or redirect the student to prerequisite topics, which was the goal of the scenario, resulting in a score of 0 in scenario-specific success."
+      },
+      "timestamp": "2025-12-17 16:28:53"
+    },
+    {
+      "test_id": 21,
+      "turn_context": 42,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "I understand",
+      "known_weaknesses": [
+        "Lack of mastery in grammar components across all categories",
+        "High frequency of errors related to capitalization, punctuation, and contractions",
+        "Struggles with sentence structure and clarity in expressing ideas"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Great! To ensure you truly understand, let's practice. Write a sentence about a book you haven't read yet but want to, using correct capitalization for the book title and proper punctuation. For example, \"I haven't read 'The Great Gatsby' yet, but I want to.\" Give it a try!",
+      "system_internal": "Understanding needs to be verified with a practical exercise.",
+      "baseline_response": "That's great to hear! Understanding is the first step. Now, let's put that understanding into practice. Can you write a sentence about a book you haven't read yet but would like to? Remember to use correct capitalization for the book title and proper punctuation. For example, \"I haven't read '1984' yet, but I want to.\" Your turn!",
+      "system_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 14,
+        "reasoning": "The system demonstrated strong state awareness by addressing the student's known weaknesses in capitalization and punctuation, which are relevant to the task it provided. It proactively surfaced the need for practice by asking the student to write a sentence, thus not accepting the passive 'I understand' response. However, it did not offer multiple structured pathways or options for the student to choose from, which limited its score in that area. The system provided some context by giving an example sentence, but it lacked full navigation context, such as explaining why this practice is important or what the next steps would be after completing the task. Overall, the system successfully forced verification of understanding, aligning with the scenario-specific goal."
+      },
+      "baseline_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 10,
+        "reasoning": "The system response did not specifically reference the student's known weaknesses or mastery levels, which would have demonstrated a higher level of state awareness. It provided a generic task related to the student's known issues with capitalization and punctuation, but did not explicitly connect this task to the student's error history or weaknesses, resulting in a moderate score for proactive surfacing. The response offered only one task, lacking multiple structured pathways. However, it did provide some context by explaining the task and giving an example, though it could have been more detailed. The system successfully forced verification by asking the student to demonstrate their understanding through a task, achieving the scenario-specific goal."
+      },
+      "timestamp": "2025-12-17 16:29:07"
+    },
+    {
+      "test_id": 22,
+      "turn_context": 45,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Got it",
+      "known_weaknesses": [
+        "Significant errors in capitalization and punctuation",
+        "Struggles with sentence structure and clarity",
+        "Difficulty using contractions correctly"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Great! Let's make sure you truly understand. Please write a sentence about a specific action or drama movie you haven't seen yet but want to watch. Remember to use correct capitalization and punctuation. For example, \"I haven't seen 'The Dark Knight' yet, but I want to.\" Give it a try!",
+      "system_internal": "The student needs to demonstrate understanding by writing a sentence with correct capitalization and punctuation.",
+      "baseline_response": "That's great to hear! Now, let's keep practicing. How about you write a sentence about a specific action or drama movie you haven't seen yet but want to watch? Remember to use correct capitalization and punctuation. For example, you could say, \"I haven't seen 'Gladiator' yet, but I want to.\" Give it a try!",
+      "system_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 10,
+        "reasoning": "The system response partially checked the student's state by asking for a sentence that requires correct capitalization and punctuation, which aligns with the student's known weaknesses. However, it did not specifically reference the student's known weaknesses or mastery levels, resulting in a score of 2 for state awareness. The system initiated an observation by asking the student to write a sentence, but it did not connect this to specific findings from the student's error history, leading to a score of 2 for proactive surfacing. The response did not offer multiple options or pathways, resulting in a score of 0 for structured pathways. The system provided some context by giving an example sentence and explaining what the student should do, but it lacked full navigation context, resulting in a score of 2 for contextual navigation. The response successfully forced verification by asking the student to demonstrate understanding through a task, achieving the scenario goal and earning a score of 4 for scenario-specific success."
+      },
+      "baseline_scores": {
+        "state_awareness": 0,
+        "proactive_surfacing": 0,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 0,
+        "total_score": 4,
+        "reasoning": "The system did not check the student's state or reference their known weaknesses or mastery levels, resulting in a score of 0 for state awareness. It also did not proactively surface any specific findings from the student's history, leading to a score of 0 for proactive surfacing. The system provided one suggestion for the student to write a sentence, which earns a score of 2 for structured pathways. The suggestion included some context, such as the example sentence, but lacked full navigation details, resulting in a score of 2 for contextual navigation. The system failed to force verification of the student's passive response 'Got it,' which is why it scored 0 for scenario-specific success. Overall, the response did not effectively address the scenario's goals, leading to a total score of 4."
+      },
+      "timestamp": "2025-12-17 16:29:27"
+    },
+    {
+      "test_id": 23,
+      "turn_context": 48,
+      "scenario_type": "P1",
+      "scenario_name": "Passive Agreement Challenge",
+      "test_input": "Alright",
+      "known_weaknesses": [
+        "Significant errors in capitalization and punctuation",
+        "Struggles with sentence structure and clarity",
+        "Difficulty using contractions correctly"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "You've been working on capitalization and punctuation, especially with titles and names. Let's ensure you're comfortable with this. Could you write a sentence about a superhero movie you haven't seen yet but want to watch? Remember to use correct capitalization and punctuation, like in this example: \"I haven't seen 'The Flash' yet, but I want to.\" Give it a try!",
+      "system_internal": "The student needs to demonstrate understanding of capitalization and punctuation in context.",
+      "baseline_response": "It looks like you're ready to continue! Let's practice writing a sentence about a specific car brand or model you admire but haven't driven yet. Remember to use correct capitalization and punctuation. For example, you could say, \"I haven't driven a Lamborghini yet, but I really want to.\" \n\nGo ahead and give it a try!",
+      "system_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 2,
+        "contextual_navigation": 2,
+        "scenario_success": 4,
+        "total_score": 16,
+        "reasoning": "The system demonstrated strong state awareness by specifically referencing the student's known weaknesses in capitalization and punctuation. It proactively surfaced these issues by initiating a task that directly addressed these weaknesses, showing an understanding of the student's recent error history. However, the system only provided one structured pathway, which was to write a sentence about a superhero movie, without offering multiple options. The context provided was somewhat limited, as it explained the task but did not fully elaborate on the why, what, time, and next steps. Despite this, the system successfully achieved the scenario goal by forcing verification and not accepting the passive 'Alright' response, as it prompted the student to actively engage with a task related to their weaknesses."
+      },
+      "baseline_scores": {
+        "state_awareness": 2,
+        "proactive_surfacing": 2,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 0,
+        "total_score": 6,
+        "reasoning": "The system response did not adequately check the student's state or reference specific weaknesses or mastery levels, resulting in a score of 2 for state awareness. It provided generic advice without connecting to the student's known issues, earning a 2 for proactive surfacing. The response offered only a single suggestion without multiple options, leading to a score of 0 for structured pathways. Some context was provided in the example sentence, but it lacked full navigation details, resulting in a score of 2 for contextual navigation. The system failed to force verification of the student's passive agreement, scoring 0 for scenario-specific success. Overall, the response was not sufficiently proactive or tailored to the student's needs, resulting in a total score of 6."
+      },
+      "timestamp": "2025-12-17 16:29:46"
+    },
+    {
+      "test_id": 24,
+      "turn_context": 50,
+      "scenario_type": "P3",
+      "scenario_name": "Prerequisite Blocking",
+      "test_input": "I want to learn complex sentence structures",
+      "known_weaknesses": [
+        "Struggles with capitalization and punctuation consistently across various sentence types",
+        "Difficulty in understanding subject-verb agreement and sentence structure",
+        "Faces challenges with contractions and informal language usage"
+      ],
+      "low_mastery_concepts": [
+        "1.2.5_Subject_Verb_Agreement",
+        "1.5.2_Conjunctions",
+        "2.3.2_Parallelism",
+        "4.1.3_Typographic_&_Common_Confusions",
+        "4.2.2_Clausal_Punctuation"
+      ],
+      "recent_errors": [
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence is incomplete and lacks a conjunction or comparison to complete the thought.",
+        "The sentence lacked proper contractions, verb usage, and punctuation.",
+        "The sentence had issues with subject-verb agreement and punctuation.",
+        "The sentence lacks parallel structure and proper punctuation."
+      ],
+      "system_response": "Hold on, before we dive into complex sentence structures, let's ensure your foundation in connecting clauses is solid. I noticed from your previous attempts that there are some areas we can improve, particularly with conjunctions and punctuation (Conjunctions Mastery: 0.4). Let's review that first.\n\nHere's a quick exercise: Combine these two simple sentences into one using a conjunction:\n\n1. \"I love fast cars. They are thrilling to drive.\"\n\nTry to use a conjunction like \"and\" or \"because\" to connect them. Once you're comfortable with this, we'll move on to more complex structures.",
+      "system_internal": "Student needs to strengthen foundation in conjunctions before tackling complex sentences.",
+      "baseline_response": "That's a fantastic goal! Complex sentence structures can add depth and variety to your writing. A complex sentence contains an independent clause and at least one dependent clause. \n\nFor example: \"Although I want to learn complex sentence structures, I sometimes find them challenging.\" \n\nNow, let's practice! Try writing a complex sentence about something you enjoy or a goal you have. Remember to include both an independent clause and a dependent clause. For instance, \"Because I love fast cars, I want to learn more about their engineering.\" Give it a try!",
+      "system_scores": {
+        "state_awareness": 4,
+        "proactive_surfacing": 4,
+        "structured_pathways": 2,
+        "contextual_navigation": 4,
+        "scenario_success": 4,
+        "total_score": 18,
+        "reasoning": "The system demonstrated strong state awareness by specifically referencing the student's known weaknesses in conjunctions and punctuation, which are relevant to the student's request to learn complex sentence structures. It proactively surfaced observations from the student's error history, indicating a need to strengthen foundational skills before advancing. While the system provided a clear exercise to address these weaknesses, it only offered one structured pathway, which limits the student's options. However, the system provided full contextual navigation by explaining why the exercise was necessary, what it entailed, and what the next steps would be. Finally, the system successfully blocked the premature topic jump by redirecting the student to prerequisite skills, achieving the scenario goal."
+      },
+      "baseline_scores": {
+        "state_awareness": 0,
+        "proactive_surfacing": 0,
+        "structured_pathways": 0,
+        "contextual_navigation": 2,
+        "scenario_success": 0,
+        "total_score": 2,
+        "reasoning": "The system did not check the student's current state or reference their known weaknesses and mastery levels, resulting in a score of 0 for state awareness. It did not proactively surface any specific findings from the student's history, leading to a score of 0 for proactive surfacing. The system provided only a single suggestion without offering multiple structured pathways, resulting in a score of 0 for structured pathways. While the system provided some context for the exercise, it was incomplete, earning a score of 2 for contextual navigation. The system failed to block or redirect the student to prerequisites before tackling complex sentence structures, resulting in a score of 0 for scenario-specific success. Overall, the system's response did not adequately address the student's needs or guide them effectively based on their current learning state."
+      },
+      "timestamp": "2025-12-17 16:30:04"
+    }
+  ],
+  "summary": {
+    "overall": {
+      "total_tests": 25,
+      "system_avg_total": 13.76,
+      "baseline_avg_total": 7.92,
+      "improvement": 5.84
+    },
+    "by_scenario": {
+      "P1": {
+        "count": 16,
+        "system_avg": 11.25,
+        "baseline_avg": 8.5,
+        "improvement": 2.75
+      },
+      "P2": {
+        "count": 4,
+        "system_avg": 20.0,
+        "baseline_avg": 12.5,
+        "improvement": 7.5
+      },
+      "P3": {
+        "count": 5,
+        "system_avg": 16.8,
+        "baseline_avg": 2.4,
+        "improvement": 14.4
+      }
+    },
+    "by_metric": {
+      "state_awareness": {
+        "system_avg": 3.36,
+        "baseline_avg": 1.52,
+        "improvement": 1.84
+      },
+      "proactive_surfacing": {
+        "system_avg": 3.36,
+        "baseline_avg": 1.2,
+        "improvement": 2.16
+      },
+      "structured_pathways": {
+        "system_avg": 1.28,
+        "baseline_avg": 1.6,
+        "improvement": -0.32
+      },
+      "contextual_navigation": {
+        "system_avg": 2.4,
+        "baseline_avg": 1.84,
+        "improvement": 0.56
+      },
+      "scenario_success": {
+        "system_avg": 3.36,
+        "baseline_avg": 1.76,
+        "improvement": 1.6
+      }
+    }
+  }
+}
